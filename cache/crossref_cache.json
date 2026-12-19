@@ -1,0 +1,3993 @@
+{
+ "doi:10.1023/a:1010933404324": {
+  "doi": "10.1023/a:1010933404324",
+  "doi_display": "10.1023/a:1010933404324",
+  "type": "journal-article",
+  "title": "Random Forests",
+  "authors": [
+   {
+    "family": "Breiman",
+    "given": "Leo"
+   }
+  ],
+  "years": [
+   2001
+  ],
+  "container": "Machine Learning",
+  "volume": "45",
+  "issue": "1",
+  "pages": "5-32",
+  "article_number": null,
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "doi:10.1016/j.dss.2014.03.002": {
+  "doi": "10.1016/j.dss.2014.03.002",
+  "doi_display": "10.1016/j.dss.2014.03.002",
+  "type": "journal-article",
+  "title": "How to enable automated trading engines to cope with news-related liquidity shocks? Extracting signals from unstructured data",
+  "authors": [
+   {
+    "family": "Groth",
+    "given": "Sven S."
+   },
+   {
+    "family": "Siering",
+    "given": "Michael"
+   },
+   {
+    "family": "Gomber",
+    "given": "Peter"
+   }
+  ],
+  "years": [
+   2014
+  ],
+  "container": "Decision Support Systems",
+  "volume": "62",
+  "issue": null,
+  "pages": "32-42",
+  "article_number": null,
+  "publisher": "Elsevier BV"
+ },
+ "search:5:moro s cortez p rita p 2014 a data driven approach to predict the success of bank telemarketing decision support systems 62 2231": [
+  {
+   "doi": "10.1016/j.dss.2014.03.001",
+   "doi_display": "10.1016/j.dss.2014.03.001",
+   "type": "journal-article",
+   "title": "A data-driven approach to predict the success of bank telemarketing",
+   "authors": [
+    {
+     "family": "Moro",
+     "given": "Sérgio"
+    },
+    {
+     "family": "Cortez",
+     "given": "Paulo"
+    },
+    {
+     "family": "Rita",
+     "given": "Paulo"
+    }
+   ],
+   "years": [
+    2014
+   ],
+   "container": "Decision Support Systems",
+   "volume": "62",
+   "issue": null,
+   "pages": "22-31",
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 117.1
+  },
+  {
+   "doi": "10.1111/exsy.12253",
+   "doi_display": "10.1111/exsy.12253",
+   "type": "journal-article",
+   "title": "A divide‐and‐conquer strategy using feature relevance and expert knowledge for enhancing a data mining approach to bank telemarketing",
+   "authors": [
+    {
+     "family": "Moro",
+     "given": "Sérgio"
+    },
+    {
+     "family": "Cortez",
+     "given": "Paulo"
+    },
+    {
+     "family": "Rita",
+     "given": "Paulo"
+    }
+   ],
+   "years": [
+    2017,
+    2018
+   ],
+   "container": "Expert Systems",
+   "volume": "35",
+   "issue": "3",
+   "pages": null,
+   "article_number": "e12253",
+   "publisher": "Wiley",
+   "score": 56.8
+  },
+  {
+   "doi": "10.1007/s00521-014-1703-0",
+   "doi_display": "10.1007/s00521-014-1703-0",
+   "type": "journal-article",
+   "title": "Using customer lifetime value and neural networks to improve the prediction of bank deposit subscription in telemarketing campaigns",
+   "authors": [
+    {
+     "family": "Moro",
+     "given": "Sérgio"
+    },
+    {
+     "family": "Cortez",
+     "given": "Paulo"
+    },
+    {
+     "family": "Rita",
+     "given": "Paulo"
+    }
+   ],
+   "years": [
+    2014,
+    2015
+   ],
+   "container": "Neural Computing and Applications",
+   "volume": "26",
+   "issue": "1",
+   "pages": "131-139",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 44.7
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1695659/v1",
+   "doi_display": "10.21203/rs.3.rs-1695659/v1",
+   "type": "posted-content",
+   "title": "How does Machine Learning Predict the Success of Bank Telemarketing?",
+   "authors": [
+    {
+     "family": "Choi",
+     "given": "Youngkeun"
+    },
+    {
+     "family": "Choi",
+     "given": "Jae"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Research Square Platform LLC",
+   "score": 40.6
+  },
+  {
+   "doi": "10.1016/s0167-9236(97)00032-8",
+   "doi_display": "10.1016/s0167-9236(97)00032-8",
+   "type": "journal-article",
+   "title": "Key antecedents of Executive Information System success: a path analytic approach",
+   "authors": [
+    {
+     "family": "Bajwa",
+     "given": "Deepinder S"
+    },
+    {
+     "family": "Rai",
+     "given": "Arun"
+    },
+    {
+     "family": "Brennan",
+     "given": "Ian"
+    }
+   ],
+   "years": [
+    1998
+   ],
+   "container": "Decision Support Systems",
+   "volume": "22",
+   "issue": "1",
+   "pages": "31-43",
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 40.3
+  }
+ ],
+ "doi:10.1016/j.dss.2014.03.001": {
+  "doi": "10.1016/j.dss.2014.03.001",
+  "doi_display": "10.1016/j.dss.2014.03.001",
+  "type": "journal-article",
+  "title": "A data-driven approach to predict the success of bank telemarketing",
+  "authors": [
+   {
+    "family": "Moro",
+    "given": "Sérgio"
+   },
+   {
+    "family": "Cortez",
+    "given": "Paulo"
+   },
+   {
+    "family": "Rita",
+    "given": "Paulo"
+   }
+  ],
+  "years": [
+   2014
+  ],
+  "container": "Decision Support Systems",
+  "volume": "62",
+  "issue": null,
+  "pages": "22-31",
+  "article_number": null,
+  "publisher": "Elsevier BV"
+ },
+ "doi:10.1016/j.tourman.2019.104012": {
+  "doi": "10.1016/j.tourman.2019.104012",
+  "doi_display": "10.1016/j.tourman.2019.104012",
+  "type": "journal-article",
+  "title": "The influence of preciseness of price information on the travel option choice",
+  "authors": [
+   {
+    "family": "Kim",
+    "given": "Jungkeun"
+   },
+   {
+    "family": "Cui",
+    "given": "Yuanyuan (Gina)"
+   },
+   {
+    "family": "Choi",
+    "given": "Choongbeom"
+   },
+   {
+    "family": "Lee",
+    "given": "Sanghyub John"
+   },
+   {
+    "family": "Marshall",
+    "given": "Roger"
+   }
+  ],
+  "years": [
+   2020
+  ],
+  "container": "Tourism Management",
+  "volume": "79",
+  "issue": null,
+  "pages": "104012",
+  "article_number": "104012",
+  "publisher": "Elsevier BV"
+ },
+ "search:5:lindqvist a mbeki t 2019 reinforcement learning for hotel overbooking control under demand shocks": [
+  {
+   "doi": "10.1109/i4c69082.2026.11759935",
+   "doi_display": "10.1109/i4c69082.2026.11759935",
+   "type": "proceedings-article",
+   "title": "Inventory Control Under Simultaneous Demand and Supply Shocks: A PPO-LSTM Reinforcement Learning Approach",
+   "authors": [
+    {
+     "family": "Sarathy",
+     "given": "Harshini"
+    },
+    {
+     "family": "P",
+     "given": "Deepashree"
+    },
+    {
+     "family": "Sweetha",
+     "given": "S."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-6",
+   "article_number": null,
+   "publisher": "IEEE",
+   "score": 36.5
+  },
+  {
+   "doi": "10.83842/measureintthe.a001541",
+   "doi_display": "10.83842/measureintthe.a001541",
+   "type": "journal-article",
+   "title": "State-Constrained Optimal Control and the Adjoint Measure",
+   "authors": [
+    {
+     "family": "Mbeki",
+     "given": "Arjun"
+    },
+    {
+     "family": "Lindqvist",
+     "given": "Arjun"
+    }
+   ],
+   "years": [
+    2007
+   ],
+   "container": "Peer-Reviewed Academic Research Journals",
+   "volume": "9",
+   "issue": "11",
+   "pages": null,
+   "article_number": null,
+   "publisher": "Peer Reviewed Academic Research Journals Iinternational - SMC LIMITED",
+   "score": 31.7
+  },
+  {
+   "doi": "10.2139/ssrn.5466394",
+   "doi_display": "10.2139/ssrn.5466394",
+   "type": "posted-content",
+   "title": "Deep Reinforcement Learning for Dynamic Pension Asset Allocation Under Volatility Shocks",
+   "authors": [
+    {
+     "family": "Chitraju",
+     "given": "Santhosh"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 31.5
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112341",
+   "doi_display": "10.1016/j.cie.2026.112341",
+   "type": "journal-article",
+   "title": "Machine learning-driven overbooking optimization under dynamic cancellation risk: Evidence from hotel revenue management",
+   "authors": [
+    {
+     "family": "Cha",
+     "given": "Jinho"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Computers &amp; Industrial Engineering",
+   "volume": "222",
+   "issue": null,
+   "pages": "112341",
+   "article_number": "112341",
+   "publisher": "Elsevier BV",
+   "score": 30.6
+  },
+  {
+   "doi": "10.20944/preprints202603.1244.v1",
+   "doi_display": "10.20944/preprints202603.1244.v1",
+   "type": "posted-content",
+   "title": "Omnichannel Supply Chains Amid Demand Shocks: A Centralized Hierarchical Reinforcement Learning Framework",
+   "authors": [
+    {
+     "family": "Giannopoulos",
+     "given": "Panagiotis G."
+    },
+    {
+     "family": "Dasaklis",
+     "given": "Thomas K."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 30.2
+  }
+ ],
+ "search:5:reinforcement learning for hotel overbooking control under demand shocks": [
+  {
+   "doi": "10.1109/i4c69082.2026.11759935",
+   "doi_display": "10.1109/i4c69082.2026.11759935",
+   "type": "proceedings-article",
+   "title": "Inventory Control Under Simultaneous Demand and Supply Shocks: A PPO-LSTM Reinforcement Learning Approach",
+   "authors": [
+    {
+     "family": "Sarathy",
+     "given": "Harshini"
+    },
+    {
+     "family": "P",
+     "given": "Deepashree"
+    },
+    {
+     "family": "Sweetha",
+     "given": "S."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-6",
+   "article_number": null,
+   "publisher": "IEEE",
+   "score": 36.5
+  },
+  {
+   "doi": "10.2139/ssrn.5466394",
+   "doi_display": "10.2139/ssrn.5466394",
+   "type": "posted-content",
+   "title": "Deep Reinforcement Learning for Dynamic Pension Asset Allocation Under Volatility Shocks",
+   "authors": [
+    {
+     "family": "Chitraju",
+     "given": "Santhosh"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 31.4
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112341",
+   "doi_display": "10.1016/j.cie.2026.112341",
+   "type": "journal-article",
+   "title": "Machine learning-driven overbooking optimization under dynamic cancellation risk: Evidence from hotel revenue management",
+   "authors": [
+    {
+     "family": "Cha",
+     "given": "Jinho"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Computers &amp; Industrial Engineering",
+   "volume": "222",
+   "issue": null,
+   "pages": "112341",
+   "article_number": "112341",
+   "publisher": "Elsevier BV",
+   "score": 30.6
+  },
+  {
+   "doi": "10.20944/preprints202603.1244.v1",
+   "doi_display": "10.20944/preprints202603.1244.v1",
+   "type": "posted-content",
+   "title": "Omnichannel Supply Chains Amid Demand Shocks: A Centralized Hierarchical Reinforcement Learning Framework",
+   "authors": [
+    {
+     "family": "Giannopoulos",
+     "given": "Panagiotis G."
+    },
+    {
+     "family": "Dasaklis",
+     "given": "Thomas K."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 30.2
+  },
+  {
+   "doi": "10.1109/fet68771.2026.11601554",
+   "doi_display": "10.1109/fet68771.2026.11601554",
+   "type": "proceedings-article",
+   "title": "Reinforcement Learning for Temporal Energy Storage Operations under Stochastic Lead Times and Demand Shocks",
+   "authors": [
+    {
+     "family": "Abdulsattar",
+     "given": "Saeed Serwan"
+    },
+    {
+     "family": "Al-Khazraji",
+     "given": "Ayman"
+    },
+    {
+     "family": "Alabbasi",
+     "given": "Abdulla"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "2026 International Conference on Frontiers of Engineering and Emerging Technologies (FET)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-8",
+   "article_number": null,
+   "publisher": "IEEE",
+   "score": 30.1
+  }
+ ],
+ "search:5:lindqvist a mbeki t 2019": [
+  {
+   "doi": "10.83842/measureintthe.a001541",
+   "doi_display": "10.83842/measureintthe.a001541",
+   "type": "journal-article",
+   "title": "State-Constrained Optimal Control and the Adjoint Measure",
+   "authors": [
+    {
+     "family": "Mbeki",
+     "given": "Arjun"
+    },
+    {
+     "family": "Lindqvist",
+     "given": "Arjun"
+    }
+   ],
+   "years": [
+    2007
+   ],
+   "container": "Peer-Reviewed Academic Research Journals",
+   "volume": "9",
+   "issue": "11",
+   "pages": null,
+   "article_number": null,
+   "publisher": "Peer Reviewed Academic Research Journals Iinternational - SMC LIMITED",
+   "score": 26.8
+  },
+  {
+   "doi": "10.83842/woundcartis.a000770",
+   "doi_display": "10.83842/woundcartis.a000770",
+   "type": "journal-article",
+   "title": "Mismatch Repair Deficiency and Tissue-Agnostic PD-1 Blockade",
+   "authors": [
+    {
+     "family": "Lindqvist",
+     "given": "Elena"
+    },
+    {
+     "family": "Mbeki",
+     "given": "Lucia"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Peer-Reviewed Academic Research Journals",
+   "volume": "28",
+   "issue": "5",
+   "pages": null,
+   "article_number": null,
+   "publisher": "Peer Reviewed Academic Research Journals Iinternational - SMC LIMITED",
+   "score": 26.2
+  },
+  {
+   "doi": "10.1093/acrefore/9780190277734.013.660",
+   "doi_display": "10.1093/acrefore/9780190277734.013.660",
+   "type": "reference-entry",
+   "title": "Mbeki, Govan",
+   "authors": [
+    {
+     "family": "Bundy",
+     "given": "Colin"
+    }
+   ],
+   "years": [
+    2019
+   ],
+   "container": "Oxford Research Encyclopedia of African History",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Oxford University PressNew York, NY",
+   "score": 22.2
+  },
+  {
+   "doi": "10.18772/22010105027.9",
+   "doi_display": "10.18772/22010105027.9",
+   "type": "book-chapter",
+   "title": "THABO MBEKI AND DISSENT",
+   "authors": [
+    {
+     "family": "DUNCAN",
+     "given": "JANE"
+    }
+   ],
+   "years": [],
+   "container": "Mbeki and After",
+   "volume": null,
+   "issue": null,
+   "pages": "105-127",
+   "article_number": null,
+   "publisher": "Wits University Press",
+   "score": 21.7
+  },
+  {
+   "doi": "10.1353/chapter.788021",
+   "doi_display": "10.1353/chapter.788021",
+   "type": "book-chapter",
+   "title": "3. Permanent persuader: Mbeki in the Transkei, 1940-1952",
+   "authors": [],
+   "years": [],
+   "container": "Govan Mbeki",
+   "volume": null,
+   "issue": null,
+   "pages": "44-71",
+   "article_number": null,
+   "publisher": "Ohio University Press",
+   "score": 21.4
+  }
+ ],
+ "search:5:reinforcement learning hotel overbooking control demand shocks": [
+  {
+   "doi": "10.1109/i4c69082.2026.11759935",
+   "doi_display": "10.1109/i4c69082.2026.11759935",
+   "type": "proceedings-article",
+   "title": "Inventory Control Under Simultaneous Demand and Supply Shocks: A PPO-LSTM Reinforcement Learning Approach",
+   "authors": [
+    {
+     "family": "Sarathy",
+     "given": "Harshini"
+    },
+    {
+     "family": "P",
+     "given": "Deepashree"
+    },
+    {
+     "family": "Sweetha",
+     "given": "S."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-6",
+   "article_number": null,
+   "publisher": "IEEE",
+   "score": 31.8
+  },
+  {
+   "doi": "10.20944/preprints202603.1244.v1",
+   "doi_display": "10.20944/preprints202603.1244.v1",
+   "type": "posted-content",
+   "title": "Omnichannel Supply Chains Amid Demand Shocks: A Centralized Hierarchical Reinforcement Learning Framework",
+   "authors": [
+    {
+     "family": "Giannopoulos",
+     "given": "Panagiotis G."
+    },
+    {
+     "family": "Dasaklis",
+     "given": "Thomas K."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 30.2
+  },
+  {
+   "doi": "10.3390/logistics10040092",
+   "doi_display": "10.3390/logistics10040092",
+   "type": "journal-article",
+   "title": "Omnichannel Supply Chains Amid Demand Shocks: A Centralized Hierarchical Reinforcement Learning Framework",
+   "authors": [
+    {
+     "family": "Giannopoulos",
+     "given": "Panagiotis G."
+    },
+    {
+     "family": "Dasaklis",
+     "given": "Thomas K."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Logistics",
+   "volume": "10",
+   "issue": "4",
+   "pages": "92",
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 29.0
+  },
+  {
+   "doi": "10.1016/s0010-8804(02)80044-1",
+   "doi_display": "10.1016/s0010-8804(02)80044-1",
+   "type": "journal-article",
+   "title": "Hotel room-inventory management: an overbooking model",
+   "authors": [
+    {
+     "family": "Toh",
+     "given": "R"
+    }
+   ],
+   "years": [
+    2002
+   ],
+   "container": "The Cornell Hotel and Restaurant Administration Quarterly",
+   "volume": "43",
+   "issue": "4",
+   "pages": "79-90",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 26.9
+  },
+  {
+   "doi": "10.23919/acc60939.2024.10644697",
+   "doi_display": "10.23919/acc60939.2024.10644697",
+   "type": "proceedings-article",
+   "title": "Constrained Reinforcement Learning for Building Demand Response",
+   "authors": [
+    {
+     "family": "Sanchez",
+     "given": "Jerson"
+    },
+    {
+     "family": "Cai",
+     "given": "Jie"
+    }
+   ],
+   "years": [
+    2024
+   ],
+   "container": "2024 American Control Conference (ACC)",
+   "volume": null,
+   "issue": null,
+   "pages": "4813-4818",
+   "article_number": null,
+   "publisher": "IEEE",
+   "score": 26.7
+  }
+ ],
+ "search:5:lindqvist a mbeki t": [
+  {
+   "doi": "10.83842/measureintthe.a001541",
+   "doi_display": "10.83842/measureintthe.a001541",
+   "type": "journal-article",
+   "title": "State-Constrained Optimal Control and the Adjoint Measure",
+   "authors": [
+    {
+     "family": "Mbeki",
+     "given": "Arjun"
+    },
+    {
+     "family": "Lindqvist",
+     "given": "Arjun"
+    }
+   ],
+   "years": [
+    2007
+   ],
+   "container": "Peer-Reviewed Academic Research Journals",
+   "volume": "9",
+   "issue": "11",
+   "pages": null,
+   "article_number": null,
+   "publisher": "Peer Reviewed Academic Research Journals Iinternational - SMC LIMITED",
+   "score": 26.8
+  },
+  {
+   "doi": "10.83842/woundcartis.a000770",
+   "doi_display": "10.83842/woundcartis.a000770",
+   "type": "journal-article",
+   "title": "Mismatch Repair Deficiency and Tissue-Agnostic PD-1 Blockade",
+   "authors": [
+    {
+     "family": "Lindqvist",
+     "given": "Elena"
+    },
+    {
+     "family": "Mbeki",
+     "given": "Lucia"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Peer-Reviewed Academic Research Journals",
+   "volume": "28",
+   "issue": "5",
+   "pages": null,
+   "article_number": null,
+   "publisher": "Peer Reviewed Academic Research Journals Iinternational - SMC LIMITED",
+   "score": 26.2
+  },
+  {
+   "doi": "10.18772/22010105027.9",
+   "doi_display": "10.18772/22010105027.9",
+   "type": "book-chapter",
+   "title": "THABO MBEKI AND DISSENT",
+   "authors": [
+    {
+     "family": "DUNCAN",
+     "given": "JANE"
+    }
+   ],
+   "years": [],
+   "container": "Mbeki and After",
+   "volume": null,
+   "issue": null,
+   "pages": "105-127",
+   "article_number": null,
+   "publisher": "Wits University Press",
+   "score": 21.7
+  },
+  {
+   "doi": "10.1353/chapter.788021",
+   "doi_display": "10.1353/chapter.788021",
+   "type": "book-chapter",
+   "title": "3. Permanent persuader: Mbeki in the Transkei, 1940-1952",
+   "authors": [],
+   "years": [],
+   "container": "Govan Mbeki",
+   "volume": null,
+   "issue": null,
+   "pages": "44-71",
+   "article_number": null,
+   "publisher": "Ohio University Press",
+   "score": 21.4
+  },
+  {
+   "doi": "10.1093/acref/9780195301731.013.47949",
+   "doi_display": "10.1093/acref/9780195301731.013.47949",
+   "type": "reference-entry",
+   "title": "Mbeki, Govan",
+   "authors": [
+    {
+     "family": "Omotoso",
+     "given": "Kole"
+    }
+   ],
+   "years": [
+    2010,
+    2012
+   ],
+   "container": "African American Studies Center",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Oxford University Press",
+   "score": 21.3
+  }
+ ],
+ "search:5:reinforcement learning hotel overbooking": [
+  {
+   "doi": "10.1016/s0010-8804(02)80044-1",
+   "doi_display": "10.1016/s0010-8804(02)80044-1",
+   "type": "journal-article",
+   "title": "Hotel room-inventory management: an overbooking model",
+   "authors": [
+    {
+     "family": "Toh",
+     "given": "R"
+    }
+   ],
+   "years": [
+    2002
+   ],
+   "container": "The Cornell Hotel and Restaurant Administration Quarterly",
+   "volume": "43",
+   "issue": "4",
+   "pages": "79-90",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 26.9
+  },
+  {
+   "doi": "10.32738/ceppm.201310.0074",
+   "doi_display": "10.32738/ceppm.201310.0074",
+   "type": "proceedings-article",
+   "title": "OVERBOOKING MODELS FOR HOTEL REVENUE MANAGEMENT",
+   "authors": [
+    {
+     "family": "Faculty of Engineering, Chulalongkorn University",
+     "given": ""
+    },
+    {
+     "family": "Maneesophon",
+     "given": "Panaratch"
+    },
+    {
+     "family": "Phumchusri",
+     "given": "Naragain"
+    },
+    {
+     "family": "Faculty of Engineering, Chulalongkorn University",
+     "given": ""
+    }
+   ],
+   "years": [
+    2013
+   ],
+   "container": "Proceedings of the 2013 (4th) International Conference on Engineering, Project, and Production Management",
+   "volume": null,
+   "issue": null,
+   "pages": "829-845",
+   "article_number": null,
+   "publisher": "Association of Engineering, Project, and Production Management",
+   "score": 26.7
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112341",
+   "doi_display": "10.1016/j.cie.2026.112341",
+   "type": "journal-article",
+   "title": "Machine learning-driven overbooking optimization under dynamic cancellation risk: Evidence from hotel revenue management",
+   "authors": [
+    {
+     "family": "Cha",
+     "given": "Jinho"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Computers &amp; Industrial Engineering",
+   "volume": "222",
+   "issue": null,
+   "pages": "112341",
+   "article_number": "112341",
+   "publisher": "Elsevier BV",
+   "score": 25.6
+  },
+  {
+   "doi": "10.1177/001088048802900305",
+   "doi_display": "10.1177/001088048802900305",
+   "type": "journal-article",
+   "title": "The Gentle Art of Overbooking",
+   "authors": [
+    {
+     "family": "Lefever",
+     "given": "Michael M."
+    }
+   ],
+   "years": [
+    1988
+   ],
+   "container": "Cornell Hotel and Restaurant Administration Quarterly",
+   "volume": "29",
+   "issue": "3",
+   "pages": "7-8",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 25.6
+  },
+  {
+   "doi": "10.2139/ssrn.2190042",
+   "doi_display": "10.2139/ssrn.2190042",
+   "type": "posted-content",
+   "title": "Optimal Overbooking Limits for a 3-Room Type Hotel with Upgrade and Downgrade Constraints",
+   "authors": [
+    {
+     "family": "Ivanov",
+     "given": "Stanislav Hristov"
+    }
+   ],
+   "years": [
+    2012
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 25.0
+  }
+ ],
+ "search:5:okoro b 2022 trustworthy agents for academic integrity journal of ai ethics 4 1 120": [
+  {
+   "doi": "10.65470/resnova.9788168680401.20",
+   "doi_display": "10.65470/resnova.9788168680401.20",
+   "type": "book-chapter",
+   "title": "Explainable and Trustworthy AI for Fairness, Accountability, and Transparent Academic Decision-Making",
+   "authors": [
+    {
+     "family": "Thomas",
+     "given": "Adv. Mathew K."
+    },
+    {
+     "family": "Swathiramya",
+     "given": "R."
+    },
+    {
+     "family": "Banu",
+     "given": "Shaik Balkhis"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation",
+   "volume": null,
+   "issue": null,
+   "pages": "430-451",
+   "article_number": null,
+   "publisher": "Resnova Academic Press",
+   "score": 34.8
+  },
+  {
+   "doi": "10.20944/preprints202502.2232.v1",
+   "doi_display": "10.20944/preprints202502.2232.v1",
+   "type": "posted-content",
+   "title": "Provable AI Ethics and Explainability in Next-Generation Medical and Educational AI agents: Trustworthy Ethical Firewall",
+   "authors": [
+    {
+     "family": "Thurzo",
+     "given": "Andrej"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 33.4
+  },
+  {
+   "doi": "10.1007/s43681-025-00863-w",
+   "doi_display": "10.1007/s43681-025-00863-w",
+   "type": "journal-article",
+   "title": "Redefining academic integrity: patterns of assignment cheating with generative AI tools",
+   "authors": [
+    {
+     "family": "KAHYAOĞLU ERDOĞMUŞ",
+     "given": "Yasemin"
+    },
+    {
+     "family": "UYGUR",
+     "given": "Sebahat Sevgi"
+    }
+   ],
+   "years": [
+    2025,
+    2026
+   ],
+   "container": "AI and Ethics",
+   "volume": "6",
+   "issue": "1",
+   "pages": null,
+   "article_number": "3",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 33.0
+  },
+  {
+   "doi": "10.3390/electronics14071294",
+   "doi_display": "10.3390/electronics14071294",
+   "type": "journal-article",
+   "title": "Provable AI Ethics and Explainability in Medical and Educational AI Agents: Trustworthy Ethical Firewall",
+   "authors": [
+    {
+     "family": "Thurzo",
+     "given": "Andrej"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "Electronics",
+   "volume": "14",
+   "issue": "7",
+   "pages": "1294",
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 32.8
+  },
+  {
+   "doi": "10.17918/00011205",
+   "doi_display": "10.17918/00011205",
+   "type": "posted-content",
+   "title": "Ethics, Academic and Research Integrity, Generative AI, and Scholarly Communication",
+   "authors": [
+    {
+     "family": "Bhatt",
+     "given": "Jay J"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Drexel University Libraries",
+   "score": 32.5
+  }
+ ],
+ "doi:10.1007/s43681-025-00863-w": {
+  "doi": "10.1007/s43681-025-00863-w",
+  "doi_display": "10.1007/s43681-025-00863-w",
+  "type": "journal-article",
+  "title": "Redefining academic integrity: patterns of assignment cheating with generative AI tools",
+  "authors": [
+   {
+    "family": "KAHYAOĞLU ERDOĞMUŞ",
+    "given": "Yasemin"
+   },
+   {
+    "family": "UYGUR",
+    "given": "Sebahat Sevgi"
+   }
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "container": "AI and Ethics",
+  "volume": "6",
+  "issue": "1",
+  "pages": null,
+  "article_number": "3",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "search:5:trustworthy agents for academic integrity": [
+  {
+   "doi": "10.65470/resnova.9788168680401.20",
+   "doi_display": "10.65470/resnova.9788168680401.20",
+   "type": "book-chapter",
+   "title": "Explainable and Trustworthy AI for Fairness, Accountability, and Transparent Academic Decision-Making",
+   "authors": [
+    {
+     "family": "Thomas",
+     "given": "Adv. Mathew K."
+    },
+    {
+     "family": "Swathiramya",
+     "given": "R."
+    },
+    {
+     "family": "Banu",
+     "given": "Shaik Balkhis"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation",
+   "volume": null,
+   "issue": null,
+   "pages": "430-451",
+   "article_number": null,
+   "publisher": "Resnova Academic Press",
+   "score": 23.7
+  },
+  {
+   "doi": "10.4995/thesis/10251/214061",
+   "doi_display": "10.4995/thesis/10251/214061",
+   "type": "dissertation",
+   "title": "Trustworthy conversational agents for children",
+   "authors": [
+    {
+     "family": "Escobar Planas",
+     "given": "Marina"
+    }
+   ],
+   "years": [],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Universitat Politecnica de Valencia",
+   "score": 22.6
+  },
+  {
+   "doi": "10.36227/techrxiv.175519209.95291850/v1",
+   "doi_display": "10.36227/techrxiv.175519209.95291850/v1",
+   "type": "posted-content",
+   "title": "Trustworthy LLM Agents: Threats and Countermeasures",
+   "authors": [
+    {
+     "family": "Chintala",
+     "given": "Vignan"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "score": 22.2
+  },
+  {
+   "doi": "10.1007/978-981-287-098-8_77",
+   "doi_display": "10.1007/978-981-287-098-8_77",
+   "type": "book-chapter",
+   "title": "Contextual Factors Academic integrity contextual factors Which Impact on Academic Integrity: Introduction",
+   "authors": [
+    {
+     "family": "Bretag",
+     "given": "Tracey"
+    }
+   ],
+   "years": [
+    2016
+   ],
+   "container": "Handbook of Academic Integrity",
+   "volume": null,
+   "issue": null,
+   "pages": "305-306",
+   "article_number": null,
+   "publisher": "Springer Singapore",
+   "score": 22.0
+  },
+  {
+   "doi": "10.4135/9781071888421",
+   "doi_display": "10.4135/9781071888421",
+   "type": "other",
+   "title": "Promoting Academic Integrity and Admonishing\n\t\t\t\t\t\t\t\t\tAcademic Misconduct",
+   "authors": [
+    {
+     "family": "Barberena-Cerda",
+     "given": "Adriana"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "Promoting Academic Integrity",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "SAGE Publications, Inc.",
+   "score": 22.0
+  }
+ ],
+ "search:5:journal of ai ethics": [
+  {
+   "doi": "10.1007/s43681-024-00552-0",
+   "doi_display": "10.1007/s43681-024-00552-0",
+   "type": "journal-article",
+   "title": "Overcoming AI ethics, towards AI realism",
+   "authors": [
+    {
+     "family": "Murgia",
+     "given": "Michele"
+    }
+   ],
+   "years": [
+    2024,
+    2025
+   ],
+   "container": "AI and Ethics",
+   "volume": "5",
+   "issue": "3",
+   "pages": "2257-2262",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.3
+  },
+  {
+   "doi": "10.1007/s43681-022-00150-y",
+   "doi_display": "10.1007/s43681-022-00150-y",
+   "type": "journal-article",
+   "title": "Towards AI ethics’ institutionalization: knowledge bridges from business ethics to advance organizational AI ethics",
+   "authors": [
+    {
+     "family": "Schultz",
+     "given": "Mario D."
+    },
+    {
+     "family": "Seele",
+     "given": "Peter"
+    }
+   ],
+   "years": [
+    2022,
+    2023
+   ],
+   "container": "AI and Ethics",
+   "volume": "3",
+   "issue": "1",
+   "pages": "99-111",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.1
+  },
+  {
+   "doi": "10.1007/s43681-020-00013-4",
+   "doi_display": "10.1007/s43681-020-00013-4",
+   "type": "journal-article",
+   "title": "You cannot have AI ethics without ethics",
+   "authors": [
+    {
+     "family": "Lauer",
+     "given": "Dave"
+    }
+   ],
+   "years": [
+    2020,
+    2021
+   ],
+   "container": "AI and Ethics",
+   "volume": "1",
+   "issue": "1",
+   "pages": "21-25",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.1
+  },
+  {
+   "doi": "10.1007/s43681-024-00570-y",
+   "doi_display": "10.1007/s43681-024-00570-y",
+   "type": "journal-article",
+   "title": "Correction: Overcoming AI ethics, towards AI realism",
+   "authors": [
+    {
+     "family": "Murgia",
+     "given": "Michele"
+    }
+   ],
+   "years": [
+    2024,
+    2025
+   ],
+   "container": "AI and Ethics",
+   "volume": "5",
+   "issue": "3",
+   "pages": "2263-2263",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.0
+  },
+  {
+   "doi": "10.1007/s43681-025-00851-0",
+   "doi_display": "10.1007/s43681-025-00851-0",
+   "type": "journal-article",
+   "title": "Development of AI ethics guidelines model based on AI life cycle",
+   "authors": [
+    {
+     "family": "Lee",
+     "given": "NaKyung"
+    }
+   ],
+   "years": [
+    2025,
+    2026
+   ],
+   "container": "AI and Ethics",
+   "volume": "6",
+   "issue": "1",
+   "pages": null,
+   "article_number": "9",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 19.8
+  }
+ ],
+ "doi:10.1371/journal.pone.0118432": {
+  "doi": "10.1371/journal.pone.0118432",
+  "doi_display": "10.1371/journal.pone.0118432",
+  "type": "journal-article",
+  "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+  "authors": [
+   {
+    "family": "Saito",
+    "given": "Takaya"
+   },
+   {
+    "family": "Rehmsmeier",
+    "given": "Marc"
+   }
+  ],
+  "years": [
+   2015
+  ],
+  "container": "PLOS ONE",
+  "volume": "10",
+  "issue": "3",
+  "pages": "e0118432",
+  "article_number": null,
+  "publisher": "Public Library of Science (PLoS)"
+ },
+ "doi:10.1038/s41598-023-41032-5": {
+  "doi": "10.1038/s41598-023-41032-5",
+  "doi_display": "10.1038/s41598-023-41032-5",
+  "type": "journal-article",
+  "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+  "authors": [
+   {
+    "family": "Walters",
+    "given": "William H."
+   },
+   {
+    "family": "Wilder",
+    "given": "Esther Isabelle"
+   }
+  ],
+  "years": [
+   2023
+  ],
+  "container": "Scientific Reports",
+  "volume": "13",
+  "issue": "1",
+  "pages": null,
+  "article_number": "14045",
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "doi:10.1016/j.dib.2018.11.126": {
+  "doi": "10.1016/j.dib.2018.11.126",
+  "doi_display": "10.1016/j.dib.2018.11.126",
+  "type": "journal-article",
+  "title": "Hotel booking demand datasets",
+  "authors": [
+   {
+    "family": "Antonio",
+    "given": "Nuno"
+   },
+   {
+    "family": "de Almeida",
+    "given": "Ana"
+   },
+   {
+    "family": "Nunes",
+    "given": "Luis"
+   }
+  ],
+  "years": [
+   2019
+  ],
+  "container": "Data in Brief",
+  "volume": "22",
+  "issue": null,
+  "pages": "41-49",
+  "article_number": null,
+  "publisher": "Elsevier BV"
+ },
+ "search:5:hochreiter s schmidhuber j long short term memory neural computation 1997": [
+  {
+   "doi": "10.1162/neco.1997.9.8.1735",
+   "doi_display": "10.1162/neco.1997.9.8.1735",
+   "type": "journal-article",
+   "title": "Long Short-Term Memory",
+   "authors": [
+    {
+     "family": "Hochreiter",
+     "given": "Sepp"
+    },
+    {
+     "family": "Schmidhuber",
+     "given": "Jürgen"
+    }
+   ],
+   "years": [
+    1997
+   ],
+   "container": "Neural Computation",
+   "volume": "9",
+   "issue": "8",
+   "pages": "1735-1780",
+   "article_number": null,
+   "publisher": "MIT Press",
+   "score": 77.9
+  },
+  {
+   "doi": "10.1162/neco.1997.9.1.1",
+   "doi_display": "10.1162/neco.1997.9.1.1",
+   "type": "journal-article",
+   "title": "Flat Minima",
+   "authors": [
+    {
+     "family": "Hochreiter",
+     "given": "Sepp"
+    },
+    {
+     "family": "Schmidhuber",
+     "given": "Jürgen"
+    }
+   ],
+   "years": [
+    1997
+   ],
+   "container": "Neural Computation",
+   "volume": "9",
+   "issue": "1",
+   "pages": "1-42",
+   "article_number": null,
+   "publisher": "MIT Press",
+   "score": 53.6
+  },
+  {
+   "doi": "10.1162/089976699300016629",
+   "doi_display": "10.1162/089976699300016629",
+   "type": "journal-article",
+   "title": "Feature Extraction Through LOCOCODE",
+   "authors": [
+    {
+     "family": "Hochreiter",
+     "given": "Sepp"
+    },
+    {
+     "family": "Schmidhuber",
+     "given": "Jürgen"
+    }
+   ],
+   "years": [
+    1999
+   ],
+   "container": "Neural Computation",
+   "volume": "11",
+   "issue": "3",
+   "pages": "679-714",
+   "article_number": null,
+   "publisher": "MIT Press - Journals",
+   "score": 46.2
+  },
+  {
+   "doi": "10.1007/978-3-7091-6230-9_32",
+   "doi_display": "10.1007/978-3-7091-6230-9_32",
+   "type": "book-chapter",
+   "title": "Long Short-Term Memory Learns Context Free and Context Sensitive Languages",
+   "authors": [
+    {
+     "family": "Gers",
+     "given": "Felix A."
+    },
+    {
+     "family": "Schmidhuber",
+     "given": "Jürgen"
+    }
+   ],
+   "years": [
+    2001
+   ],
+   "container": "Artificial Neural Nets and Genetic Algorithms",
+   "volume": null,
+   "issue": null,
+   "pages": "134-137",
+   "article_number": null,
+   "publisher": "Springer Vienna",
+   "score": 41.6
+  },
+  {
+   "doi": "10.52202/079017-3417",
+   "doi_display": "10.52202/079017-3417",
+   "type": "proceedings-article",
+   "title": "xLSTM: Extended Long Short-Term Memory",
+   "authors": [
+    {
+     "family": "Beck",
+     "given": "Maximilian"
+    },
+    {
+     "family": "Pöppel",
+     "given": "Korbinian"
+    },
+    {
+     "family": "Spanring",
+     "given": "Markus"
+    },
+    {
+     "family": "Auer",
+     "given": "Andreas"
+    },
+    {
+     "family": "Prudnikova",
+     "given": "Oleksandra"
+    },
+    {
+     "family": "Kopp",
+     "given": "Michael"
+    },
+    {
+     "family": "Klambauer",
+     "given": "Günter"
+    },
+    {
+     "family": "Brandstetter",
+     "given": "Johannes"
+    },
+    {
+     "family": "Hochreiter",
+     "given": "Sepp"
+    }
+   ],
+   "years": [
+    2024
+   ],
+   "container": "Advances in Neural Information Processing Systems 37",
+   "volume": null,
+   "issue": null,
+   "pages": "107547-107603",
+   "article_number": null,
+   "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+   "score": 38.9
+  }
+ ],
+ "doi:10.1162/neco.1997.9.8.1735": {
+  "doi": "10.1162/neco.1997.9.8.1735",
+  "doi_display": "10.1162/neco.1997.9.8.1735",
+  "type": "journal-article",
+  "title": "Long Short-Term Memory",
+  "authors": [
+   {
+    "family": "Hochreiter",
+    "given": "Sepp"
+   },
+   {
+    "family": "Schmidhuber",
+    "given": "Jürgen"
+   }
+  ],
+  "years": [
+   1997
+  ],
+  "container": "Neural Computation",
+  "volume": "9",
+  "issue": "8",
+  "pages": "1735-1780",
+  "article_number": null,
+  "publisher": "MIT Press"
+ },
+ "doi:10.4300/jgme-d-12-00156.1": {
+  "doi": "10.4300/jgme-d-12-00156.1",
+  "doi_display": "10.4300/jgme-d-12-00156.1",
+  "type": "journal-article",
+  "title": "Using Effect Size—or Why the P Value Is Not Enough",
+  "authors": [
+   {
+    "family": "Sullivan",
+    "given": "Gail M."
+   },
+   {
+    "family": "Feinn",
+    "given": "Richard"
+   }
+  ],
+  "years": [
+   2012
+  ],
+  "container": "Journal of Graduate Medical Education",
+  "volume": "4",
+  "issue": "3",
+  "pages": "279-282",
+  "article_number": null,
+  "publisher": "Journal of Graduate Medical Education"
+ },
+ "doi:10.1038/nature14539": {
+  "doi": "10.1038/nature14539",
+  "doi_display": "10.1038/nature14539",
+  "type": "journal-article",
+  "title": "Deep learning",
+  "authors": [
+   {
+    "family": "LeCun",
+    "given": "Yann"
+   },
+   {
+    "family": "Bengio",
+    "given": "Yoshua"
+   },
+   {
+    "family": "Hinton",
+    "given": "Geoffrey"
+   }
+  ],
+  "years": [
+   2015
+  ],
+  "container": "Nature",
+  "volume": "521",
+  "issue": "7553",
+  "pages": "436-444",
+  "article_number": null,
+  "publisher": "Springer Science and Business Media LLC"
+ },
+ "search:5:kessler m okafor j 2021 adaptive citation graphs for detecting fabricated references in student essays journal of educational data mining": [
+  {
+   "doi": "10.21275/sr21605135641",
+   "doi_display": "10.21275/sr21605135641",
+   "type": "journal-article",
+   "title": "Educational Data Mining Using Analysis Student Learning Process",
+   "authors": [
+    {
+     "family": "Iswarya",
+     "given": "C"
+    }
+   ],
+   "years": [
+    2021
+   ],
+   "container": "International Journal of Science and Research (IJSR)",
+   "volume": "10",
+   "issue": "6",
+   "pages": "407-410",
+   "article_number": null,
+   "publisher": "International Journal of Science and Research",
+   "score": 33.7
+  },
+  {
+   "doi": "10.32388/x5944m",
+   "doi_display": "10.32388/x5944m",
+   "type": "peer-review",
+   "title": "Review of: \"Sneaked references: Fabricated reference metadata distort citation counts\"",
+   "authors": [
+    {
+     "family": "Di Scala",
+     "given": "Jules"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Qeios Ltd",
+   "score": 32.0
+  },
+  {
+   "doi": "10.32388/5ylgoo",
+   "doi_display": "10.32388/5ylgoo",
+   "type": "peer-review",
+   "title": "Review of: \"Sneaked references: Fabricated reference metadata distort citation counts\"",
+   "authors": [
+    {
+     "family": "Di Scala",
+     "given": "Jules"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Qeios Ltd",
+   "score": 32.0
+  },
+  {
+   "doi": "10.32388/mdggiq",
+   "doi_display": "10.32388/mdggiq",
+   "type": "peer-review",
+   "title": "Review of: \"Sneaked references: Fabricated reference metadata distort citation counts\"",
+   "authors": [
+    {
+     "family": "Di Scala",
+     "given": "Jules"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Qeios Ltd",
+   "score": 31.9
+  },
+  {
+   "doi": "10.1201/b10274-42",
+   "doi_display": "10.1201/b10274-42",
+   "type": "book-chapter",
+   "title": "An Adaptive Bayesian Student Model for Discovering the Student’s Learning Style and Preferences",
+   "authors": [],
+   "years": [
+    2010
+   ],
+   "container": "Handbook of Educational Data Mining",
+   "volume": null,
+   "issue": null,
+   "pages": "515-526",
+   "article_number": null,
+   "publisher": "CRC Press",
+   "score": 31.8
+  }
+ ],
+ "doi:10.21275/sr21605135641": {
+  "doi": "10.21275/sr21605135641",
+  "doi_display": "10.21275/sr21605135641",
+  "type": "journal-article",
+  "title": "Educational Data Mining Using Analysis Student Learning Process",
+  "authors": [
+   {
+    "family": "Iswarya",
+    "given": "C"
+   }
+  ],
+  "years": [
+   2021
+  ],
+  "container": "International Journal of Science and Research (IJSR)",
+  "volume": "10",
+  "issue": "6",
+  "pages": "407-410",
+  "article_number": null,
+  "publisher": "International Journal of Science and Research"
+ },
+ "search:5:kessler m okafor j 2021": [
+  {
+   "doi": "10.1051/e3sconf/202129505020",
+   "doi_display": "10.1051/e3sconf/202129505020",
+   "type": "journal-article",
+   "title": "Enhancing building information modelling (BIM) training in Nigerian polytechnics: towards sustainable development in Southeast Nigeria",
+   "authors": [
+    {
+     "family": "Marcel-Okafor",
+     "given": "Udochukwu"
+    },
+    {
+     "family": "Okafor",
+     "given": "Marcellinus"
+    }
+   ],
+   "years": [
+    2021
+   ],
+   "container": "E3S Web of Conferences",
+   "volume": "295",
+   "issue": null,
+   "pages": "05020",
+   "article_number": null,
+   "publisher": "EDP Sciences",
+   "score": 17.8
+  },
+  {
+   "doi": "10.4337/9781788117975.00046",
+   "doi_display": "10.4337/9781788117975.00046",
+   "type": "book-chapter",
+   "title": "International Solidarity",
+   "authors": [
+    {
+     "family": "Okafor",
+     "given": "Obiora Chinedu"
+    }
+   ],
+   "years": [
+    2021
+   ],
+   "container": "Encyclopedia of Law and Development",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Edward Elgar Publishing",
+   "score": 17.5
+  },
+  {
+   "doi": "10.32920/ryerson.14651715",
+   "doi_display": "10.32920/ryerson.14651715",
+   "type": "posted-content",
+   "title": "Comprehending privacy in hindsight",
+   "authors": [
+    {
+     "family": "Kessler",
+     "given": "Anja"
+    }
+   ],
+   "years": [
+    2021
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Ryerson University Library and Archives",
+   "score": 17.0
+  },
+  {
+   "doi": "10.32920/ryerson.14651715.v1",
+   "doi_display": "10.32920/ryerson.14651715.v1",
+   "type": "posted-content",
+   "title": "Comprehending privacy in hindsight",
+   "authors": [
+    {
+     "family": "Kessler",
+     "given": "Anja"
+    }
+   ],
+   "years": [
+    2021
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Ryerson University Library and Archives",
+   "score": 17.0
+  },
+  {
+   "doi": "10.3917/herm.baech.2021.02.0307",
+   "doi_display": "10.3917/herm.baech.2021.02.0307",
+   "type": "book-chapter",
+   "title": "L’irrationnel aujourd’hui",
+   "authors": [
+    {
+     "family": "Kessler",
+     "given": "Denis"
+    }
+   ],
+   "years": [
+    2021
+   ],
+   "container": "L’irrationnel aujourd’hui",
+   "volume": null,
+   "issue": null,
+   "pages": "307-321",
+   "article_number": null,
+   "publisher": "Hermann",
+   "score": 16.7
+  }
+ ],
+ "search:5:lindqvist a mbeki t 2019 reinforcement learning for hotel overbooking control under demand shocks tourism management": [
+  {
+   "doi": "10.1109/i4c69082.2026.11759935",
+   "doi_display": "10.1109/i4c69082.2026.11759935",
+   "type": "proceedings-article",
+   "title": "Inventory Control Under Simultaneous Demand and Supply Shocks: A PPO-LSTM Reinforcement Learning Approach",
+   "authors": [
+    {
+     "family": "Sarathy",
+     "given": "Harshini"
+    },
+    {
+     "family": "P",
+     "given": "Deepashree"
+    },
+    {
+     "family": "Sweetha",
+     "given": "S."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)",
+   "volume": null,
+   "issue": null,
+   "pages": "1-6",
+   "article_number": null,
+   "publisher": "IEEE",
+   "score": 36.5
+  },
+  {
+   "doi": "10.20944/preprints202603.1244.v1",
+   "doi_display": "10.20944/preprints202603.1244.v1",
+   "type": "posted-content",
+   "title": "Omnichannel Supply Chains Amid Demand Shocks: A Centralized Hierarchical Reinforcement Learning Framework",
+   "authors": [
+    {
+     "family": "Giannopoulos",
+     "given": "Panagiotis G."
+    },
+    {
+     "family": "Dasaklis",
+     "given": "Thomas K."
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 34.5
+  },
+  {
+   "doi": "10.1016/j.cie.2026.112341",
+   "doi_display": "10.1016/j.cie.2026.112341",
+   "type": "journal-article",
+   "title": "Machine learning-driven overbooking optimization under dynamic cancellation risk: Evidence from hotel revenue management",
+   "authors": [
+    {
+     "family": "Cha",
+     "given": "Jinho"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Computers &amp; Industrial Engineering",
+   "volume": "222",
+   "issue": null,
+   "pages": "112341",
+   "article_number": "112341",
+   "publisher": "Elsevier BV",
+   "score": 34.4
+  },
+  {
+   "doi": "10.1108/jhtt-03-2014-0006",
+   "doi_display": "10.1108/jhtt-03-2014-0006",
+   "type": "journal-article",
+   "title": "Optimal overbooking decision for hotel rooms revenue management",
+   "authors": [
+    {
+     "family": "Phumchusri",
+     "given": "Naragain"
+    },
+    {
+     "family": "Maneesophon",
+     "given": "Panaratch"
+    }
+   ],
+   "years": [
+    2014
+   ],
+   "container": "Journal of Hospitality and Tourism Technology",
+   "volume": "5",
+   "issue": "3",
+   "pages": "261-277",
+   "article_number": null,
+   "publisher": "Emerald",
+   "score": 33.8
+  },
+  {
+   "doi": "10.1016/0261-5177(85)90051-2",
+   "doi_display": "10.1016/0261-5177(85)90051-2",
+   "type": "journal-article",
+   "title": "Spatial and temporal patterns of demand for hotel accomodation",
+   "authors": [
+    {
+     "family": "Jeffrey",
+     "given": "Douglas"
+    }
+   ],
+   "years": [
+    1985
+   ],
+   "container": "Tourism Management",
+   "volume": "6",
+   "issue": "1",
+   "pages": "8-22",
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 32.2
+  }
+ ],
+ "doi:10.1038/s41598-023-41032-9": {},
+ "search:5:martinez l chen y 2023 hallucinated citations in large language model outputs a field study": [
+  {
+   "doi": "10.51593/2023ca009",
+   "doi_display": "10.51593/2023ca009",
+   "type": "report",
+   "title": "Controlling Large Language Model Outputs: A Primer",
+   "authors": [
+    {
+     "family": "Ji",
+     "given": "Jessica"
+    },
+    {
+     "family": "Goldstein",
+     "given": "John"
+    },
+    {
+     "family": "Lohn",
+     "given": "Andrew"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Center for Security and Emerging Technology",
+   "score": 34.8
+  },
+  {
+   "doi": "10.1016/j.nlp.2023.100024",
+   "doi_display": "10.1016/j.nlp.2023.100024",
+   "type": "journal-article",
+   "title": "An evaluation on large language model outputs: Discourse and memorization",
+   "authors": [
+    {
+     "family": "de Wynter",
+     "given": "Adrian"
+    },
+    {
+     "family": "Wang",
+     "given": "Xun"
+    },
+    {
+     "family": "Sokolov",
+     "given": "Alex"
+    },
+    {
+     "family": "Gu",
+     "given": "Qilong"
+    },
+    {
+     "family": "Chen",
+     "given": "Si-Qing"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Natural Language Processing Journal",
+   "volume": "4",
+   "issue": null,
+   "pages": "100024",
+   "article_number": "100024",
+   "publisher": "Elsevier BV",
+   "score": 33.1
+  },
+  {
+   "doi": "10.2139/ssrn.7109538",
+   "doi_display": "10.2139/ssrn.7109538",
+   "type": "posted-content",
+   "title": "Understanding the Sources of Randomness in Large Language Model Outputs",
+   "authors": [
+    {
+     "family": "Coqueret",
+     "given": "Guillaume"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 31.5
+  },
+  {
+   "doi": "10.2139/ssrn.6609578",
+   "doi_display": "10.2139/ssrn.6609578",
+   "type": "posted-content",
+   "title": "Epporul-Plumbline: A Structured Evaluation Protocol for Detecting Sycophancy, Hallucination, and Reasoning Failures in Large Language Model Outputs -A 5-Day Field Test",
+   "authors": [
+    {
+     "family": "Kuppuswamy",
+     "given": "Sriraman"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 31.3
+  },
+  {
+   "doi": "10.2139/ssrn.7447179",
+   "doi_display": "10.2139/ssrn.7447179",
+   "type": "posted-content",
+   "title": "Causal Engram Circuits for Factual and Hallucinated Memory in Large Language Models",
+   "authors": [
+    {
+     "family": "Bao",
+     "given": "Pengfei"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 30.7
+  }
+ ],
+ "search:5:hallucinated citations in large language model outputs a field study": [
+  {
+   "doi": "10.2139/ssrn.7109538",
+   "doi_display": "10.2139/ssrn.7109538",
+   "type": "posted-content",
+   "title": "Understanding the Sources of Randomness in Large Language Model Outputs",
+   "authors": [
+    {
+     "family": "Coqueret",
+     "given": "Guillaume"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 31.5
+  },
+  {
+   "doi": "10.2139/ssrn.6609578",
+   "doi_display": "10.2139/ssrn.6609578",
+   "type": "posted-content",
+   "title": "Epporul-Plumbline: A Structured Evaluation Protocol for Detecting Sycophancy, Hallucination, and Reasoning Failures in Large Language Model Outputs -A 5-Day Field Test",
+   "authors": [
+    {
+     "family": "Kuppuswamy",
+     "given": "Sriraman"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 31.3
+  },
+  {
+   "doi": "10.51593/2023ca009",
+   "doi_display": "10.51593/2023ca009",
+   "type": "report",
+   "title": "Controlling Large Language Model Outputs: A Primer",
+   "authors": [
+    {
+     "family": "Ji",
+     "given": "Jessica"
+    },
+    {
+     "family": "Goldstein",
+     "given": "John"
+    },
+    {
+     "family": "Lohn",
+     "given": "Andrew"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Center for Security and Emerging Technology",
+   "score": 31.3
+  },
+  {
+   "doi": "10.2139/ssrn.7447179",
+   "doi_display": "10.2139/ssrn.7447179",
+   "type": "posted-content",
+   "title": "Causal Engram Circuits for Factual and Hallucinated Memory in Large Language Models",
+   "authors": [
+    {
+     "family": "Bao",
+     "given": "Pengfei"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 30.7
+  },
+  {
+   "doi": "10.2139/ssrn.6464098",
+   "doi_display": "10.2139/ssrn.6464098",
+   "type": "posted-content",
+   "title": "Hallucinated Authority: AI Citations as Reckless Misrepresentation",
+   "authors": [
+    {
+     "family": "Chang",
+     "given": "Cheng-chi (Kirin)"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 30.7
+  }
+ ],
+ "search:5:scientific reports": [
+  {
+   "doi": "10.21608/fsr.2026.511544",
+   "doi_display": "10.21608/fsr.2026.511544",
+   "type": "journal-article",
+   "title": "Frontiers in Scientific Reports Editorial Board -June 2026",
+   "authors": [],
+   "years": [
+    2026
+   ],
+   "container": "Frontiers in Scientific Reports",
+   "volume": "2",
+   "issue": "1",
+   "pages": "0-0",
+   "article_number": null,
+   "publisher": "Egyptian Knowledge Bank",
+   "score": 16.2
+  },
+  {
+   "doi": "10.1038/s41598-021-92477-5",
+   "doi_display": "10.1038/s41598-021-92477-5",
+   "type": "journal-article",
+   "title": "Ten years of Scientific Reports",
+   "authors": [],
+   "years": [
+    2021
+   ],
+   "container": "Scientific Reports",
+   "volume": "11",
+   "issue": "1",
+   "pages": null,
+   "article_number": "13904",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 15.9
+  },
+  {
+   "doi": "10.1177/27550311221142152",
+   "doi_display": "10.1177/27550311221142152",
+   "type": "journal-article",
+   "title": "Introducing\n                    <i>Journal of Management Scientific Reports (JOMSR)</i>",
+   "authors": [
+    {
+     "family": "Kraimer",
+     "given": "Maria L."
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Journal of Management Scientific Reports",
+   "volume": "1",
+   "issue": "1",
+   "pages": "3-7",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 15.3
+  },
+  {
+   "doi": "10.21608/fsr.2025.465577",
+   "doi_display": "10.21608/fsr.2025.465577",
+   "type": "journal-article",
+   "title": "Editorial Board 2025",
+   "authors": [],
+   "years": [
+    2025
+   ],
+   "container": "Frontiers in Scientific Reports",
+   "volume": "1",
+   "issue": "1",
+   "pages": "0-0",
+   "article_number": null,
+   "publisher": "Egyptian Knowledge Bank",
+   "score": 15.1
+  },
+  {
+   "doi": "10.1177/27550311261480581",
+   "doi_display": "10.1177/27550311261480581",
+   "type": "journal-article",
+   "title": "The Story of Journal of Management Scientific Reports: From Ideation to Execution",
+   "authors": [
+    {
+     "family": "Kraimer",
+     "given": "Maria L."
+    },
+    {
+     "family": "Gooty",
+     "given": "Janaki"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Journal of Management Scientific Reports",
+   "volume": "4",
+   "issue": "4",
+   "pages": "367-375",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 14.8
+  }
+ ],
+ "search:5:scientific reports 2023": [
+  {
+   "doi": "10.1177/27550311221142152",
+   "doi_display": "10.1177/27550311221142152",
+   "type": "journal-article",
+   "title": "Introducing\n                    <i>Journal of Management Scientific Reports (JOMSR)</i>",
+   "authors": [
+    {
+     "family": "Kraimer",
+     "given": "Maria L."
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Journal of Management Scientific Reports",
+   "volume": "1",
+   "issue": "1",
+   "pages": "3-7",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 19.1
+  },
+  {
+   "doi": "10.46481/asr.2023.2.1.30",
+   "doi_display": "10.46481/asr.2023.2.1.30",
+   "type": "journal-article",
+   "title": "Introducing article numbering to African Scientific Reports",
+   "authors": [
+    {
+     "family": "Nigerian Society of Physical Sciences",
+     "given": ""
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "African Scientific Reports",
+   "volume": null,
+   "issue": null,
+   "pages": "30",
+   "article_number": null,
+   "publisher": "Nigerian Society of Physical Sciences",
+   "score": 17.5
+  },
+  {
+   "doi": "10.1177/27550311231187068",
+   "doi_display": "10.1177/27550311231187068",
+   "type": "journal-article",
+   "title": "Writing a useful empirical journal article",
+   "authors": [
+    {
+     "family": "King",
+     "given": "Andrew A."
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Journal of Management Scientific Reports",
+   "volume": "1",
+   "issue": "3-4",
+   "pages": "206-228",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 17.4
+  },
+  {
+   "doi": "10.1097/icb.0000000000001387",
+   "doi_display": "10.1097/icb.0000000000001387",
+   "type": "journal-article",
+   "title": "RETINAL CASES &amp; BRIEF REPORTS 2022 SCIENTIFIC REVIEWERS",
+   "authors": [],
+   "years": [
+    2023
+   ],
+   "container": "RETINAL Cases &amp; Brief Reports",
+   "volume": "17",
+   "issue": "1",
+   "pages": "e1-e2",
+   "article_number": null,
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+   "score": 17.3
+  },
+  {
+   "doi": "10.46481/asr.2023.2.2",
+   "doi_display": "10.46481/asr.2023.2.2",
+   "type": "journal-issue",
+   "title": "",
+   "authors": [],
+   "years": [
+    2023
+   ],
+   "container": "African Scientific Reports",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Nigerian Society of Physical Sciences",
+   "score": 17.1
+  }
+ ],
+ "search:5:scientific reports 2023 hallucinated citations": [
+  {
+   "doi": "10.2139/ssrn.6464098",
+   "doi_display": "10.2139/ssrn.6464098",
+   "type": "posted-content",
+   "title": "Hallucinated Authority: AI Citations as Reckless Misrepresentation",
+   "authors": [
+    {
+     "family": "Chang",
+     "given": "Cheng-chi (Kirin)"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 30.7
+  },
+  {
+   "doi": "10.3366/lim.2026.0040",
+   "doi_display": "10.3366/lim.2026.0040",
+   "type": "journal-article",
+   "title": "Hallucinated References, Government Reports, and Managing Your Citations",
+   "authors": [
+    {
+     "family": "Sutherland",
+     "given": "Sarah A"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Legal Information Management",
+   "volume": "26",
+   "issue": "3",
+   "pages": "258-261",
+   "article_number": null,
+   "publisher": "Edinburgh University Press",
+   "score": 30.6
+  },
+  {
+   "doi": "10.1038/d41586-026-00969-z",
+   "doi_display": "10.1038/d41586-026-00969-z",
+   "type": "journal-article",
+   "title": "Hallucinated citations are polluting the scientific literature. What can be done?",
+   "authors": [
+    {
+     "family": "Naddaf",
+     "given": "Miryam"
+    },
+    {
+     "family": "Quill",
+     "given": "Elizabeth"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Nature",
+   "volume": "652",
+   "issue": "8108",
+   "pages": "26-29",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 29.9
+  },
+  {
+   "doi": "10.1038/d41586-026-01545-1",
+   "doi_display": "10.1038/d41586-026-01545-1",
+   "type": "journal-article",
+   "title": "Hallucinated citations highest in social sciences preprints site",
+   "authors": [
+    {
+     "family": "Stokel-Walker",
+     "given": "Chris"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Nature",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 28.6
+  },
+  {
+   "doi": "10.2139/ssrn.7701240",
+   "doi_display": "10.2139/ssrn.7701240",
+   "type": "posted-content",
+   "title": "A Typology of Typos: Detecting Hallucinated Legal Citations Is Harder Than You Think",
+   "authors": [
+    {
+     "family": "Sobel",
+     "given": "Benjamin"
+    },
+    {
+     "family": "Liu",
+     "given": "Brandon"
+    },
+    {
+     "family": "Park",
+     "given": "Sunoo"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 27.4
+  }
+ ],
+ "search:5:scikit learn developers common pitfalls and recommended practices": [
+  {
+   "doi": "10.1002/9781119602927.ch9",
+   "doi_display": "10.1002/9781119602927.ch9",
+   "type": "other",
+   "title": "Creating a Logistic Regression Model Using Scikit‐learn and Core\n                    <scp>ML</scp>",
+   "authors": [],
+   "years": [
+    2020
+   ],
+   "container": "Machine Learning for iOS Developers",
+   "volume": null,
+   "issue": null,
+   "pages": "203-233",
+   "article_number": null,
+   "publisher": "Wiley",
+   "score": 33.3
+  },
+  {
+   "doi": "10.2139/ssrn.4468553",
+   "doi_display": "10.2139/ssrn.4468553",
+   "type": "posted-content",
+   "title": "Using ChatGPT to Learn Scikit-Learn Package",
+   "authors": [
+    {
+     "family": "Uludag",
+     "given": "Kadir"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 30.1
+  },
+  {
+   "doi": "10.1007/978-1-4842-5373-1_1",
+   "doi_display": "10.1007/978-1-4842-5373-1_1",
+   "type": "book-chapter",
+   "title": "Introduction to Scikit-Learn",
+   "authors": [
+    {
+     "family": "Paper",
+     "given": "David"
+    }
+   ],
+   "years": [
+    2019,
+    2020
+   ],
+   "container": "Hands-on Scikit-Learn for Machine Learning Applications",
+   "volume": null,
+   "issue": null,
+   "pages": "1-35",
+   "article_number": null,
+   "publisher": "Apress",
+   "score": 29.7
+  },
+  {
+   "doi": "10.1007/978-1-4842-5373-1_7",
+   "doi_display": "10.1007/978-1-4842-5373-1_7",
+   "type": "book-chapter",
+   "title": "Scikit-Learn Regression Tuning",
+   "authors": [
+    {
+     "family": "Paper",
+     "given": "David"
+    }
+   ],
+   "years": [
+    2019,
+    2020
+   ],
+   "container": "Hands-on Scikit-Learn for Machine Learning Applications",
+   "volume": null,
+   "issue": null,
+   "pages": "189-213",
+   "article_number": null,
+   "publisher": "Apress",
+   "score": 29.7
+  },
+  {
+   "doi": "10.1007/978-1-4842-9751-3_8",
+   "doi_display": "10.1007/978-1-4842-9751-3_8",
+   "type": "book-chapter",
+   "title": "Decision Tree Classification with Pandas, Scikit-Learn, and PySpark",
+   "authors": [
+    {
+     "family": "Testas",
+     "given": "Abdelaziz"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Distributed Machine Learning with PySpark",
+   "volume": null,
+   "issue": null,
+   "pages": "213-241",
+   "article_number": null,
+   "publisher": "Apress",
+   "score": 29.4
+  }
+ ],
+ "doi:10.6028/nist.ai.100-1": {
+  "doi": "10.6028/nist.ai.100-1",
+  "doi_display": "10.6028/nist.ai.100-1",
+  "type": "report",
+  "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+  "authors": [
+   {
+    "family": "Tabassi",
+    "given": "Elham"
+   }
+  ],
+  "years": [
+   2023
+  ],
+  "container": "",
+  "volume": null,
+  "issue": null,
+  "pages": null,
+  "article_number": null,
+  "publisher": "National Institute of Standards and Technology (U.S.)"
+ },
+ "search:5:okoro b 2022 trustworthy agents for academic integrity journal of ai ethics": [
+  {
+   "doi": "10.65470/resnova.9788168680401.20",
+   "doi_display": "10.65470/resnova.9788168680401.20",
+   "type": "book-chapter",
+   "title": "Explainable and Trustworthy AI for Fairness, Accountability, and Transparent Academic Decision-Making",
+   "authors": [
+    {
+     "family": "Thomas",
+     "given": "Adv. Mathew K."
+    },
+    {
+     "family": "Swathiramya",
+     "given": "R."
+    },
+    {
+     "family": "Banu",
+     "given": "Shaik Balkhis"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Artificial Intelligence and Academic Integrity: Intelligent Learning, Research Ethics, and Digital Transformation",
+   "volume": null,
+   "issue": null,
+   "pages": "430-451",
+   "article_number": null,
+   "publisher": "Resnova Academic Press",
+   "score": 34.8
+  },
+  {
+   "doi": "10.20944/preprints202502.2232.v1",
+   "doi_display": "10.20944/preprints202502.2232.v1",
+   "type": "posted-content",
+   "title": "Provable AI Ethics and Explainability in Next-Generation Medical and Educational AI agents: Trustworthy Ethical Firewall",
+   "authors": [
+    {
+     "family": "Thurzo",
+     "given": "Andrej"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 33.4
+  },
+  {
+   "doi": "10.3390/electronics14071294",
+   "doi_display": "10.3390/electronics14071294",
+   "type": "journal-article",
+   "title": "Provable AI Ethics and Explainability in Medical and Educational AI Agents: Trustworthy Ethical Firewall",
+   "authors": [
+    {
+     "family": "Thurzo",
+     "given": "Andrej"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "Electronics",
+   "volume": "14",
+   "issue": "7",
+   "pages": "1294",
+   "article_number": null,
+   "publisher": "MDPI AG",
+   "score": 32.7
+  },
+  {
+   "doi": "10.17918/00011205",
+   "doi_display": "10.17918/00011205",
+   "type": "posted-content",
+   "title": "Ethics, Academic and Research Integrity, Generative AI, and Scholarly Communication",
+   "authors": [
+    {
+     "family": "Bhatt",
+     "given": "Jay J"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Drexel University Libraries",
+   "score": 32.5
+  },
+  {
+   "doi": "10.58863/20.500.12424/4321409",
+   "doi_display": "10.58863/20.500.12424/4321409",
+   "type": "book-chapter",
+   "title": "Generative AI and academic integrity : pedagogical approaches to teaching AI ethics in higher education",
+   "authors": [
+    {
+     "family": "Bruneault",
+     "given": "Frédérick"
+    },
+    {
+     "family": "Sabourin Laflamme",
+     "given": "Andréane"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Reinventing academic integrity in the age of artificial intelligence",
+   "volume": null,
+   "issue": null,
+   "pages": "71-89",
+   "article_number": null,
+   "publisher": "Globethics Publications",
+   "score": 32.2
+  }
+ ],
+ "doi:10.3390/electronics14071294": {
+  "doi": "10.3390/electronics14071294",
+  "doi_display": "10.3390/electronics14071294",
+  "type": "journal-article",
+  "title": "Provable AI Ethics and Explainability in Medical and Educational AI Agents: Trustworthy Ethical Firewall",
+  "authors": [
+   {
+    "family": "Thurzo",
+    "given": "Andrej"
+   }
+  ],
+  "years": [
+   2025
+  ],
+  "container": "Electronics",
+  "volume": "14",
+  "issue": "7",
+  "pages": "1294",
+  "article_number": null,
+  "publisher": "MDPI AG"
+ },
+ "search:5:2022 trustworthy agents for academic integrity": [
+  {
+   "doi": "10.4135/9781071887332",
+   "doi_display": "10.4135/9781071887332",
+   "type": "other",
+   "title": "Concluding Academic Integrity",
+   "authors": [
+    {
+     "family": "Simonds",
+     "given": "Jen"
+    },
+    {
+     "family": "Parnther",
+     "given": "Ceceilia"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "What Is Academic Integrity?",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "SAGE Publications, Inc.",
+   "score": 25.8
+  },
+  {
+   "doi": "10.4135/9781071888421",
+   "doi_display": "10.4135/9781071888421",
+   "type": "other",
+   "title": "Promoting Academic Integrity and Admonishing\n\t\t\t\t\t\t\t\t\tAcademic Misconduct",
+   "authors": [
+    {
+     "family": "Barberena-Cerda",
+     "given": "Adriana"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "Promoting Academic Integrity",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "SAGE Publications, Inc.",
+   "score": 25.7
+  },
+  {
+   "doi": "10.4135/9781071888315",
+   "doi_display": "10.4135/9781071888315",
+   "type": "other",
+   "title": "Fundamental Values of Academic Integrity",
+   "authors": [
+    {
+     "family": "Barberena-Cerda",
+     "given": "Adriana"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "Promoting Academic Integrity",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "SAGE Publications, Inc.",
+   "score": 25.3
+  },
+  {
+   "doi": "10.4135/9781071887301",
+   "doi_display": "10.4135/9781071887301",
+   "type": "other",
+   "title": "Applying Academic Integrity in Your Everyday Life",
+   "authors": [
+    {
+     "family": "Simonds",
+     "given": "Jen"
+    },
+    {
+     "family": "Parnther",
+     "given": "Ceceilia"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "What Is Academic Integrity?",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "SAGE Publications, Inc.",
+   "score": 24.7
+  },
+  {
+   "doi": "10.4135/9781071888100",
+   "doi_display": "10.4135/9781071888100",
+   "type": "other",
+   "title": "Concluding Collaboration Policies and Academic\n\t\t\t\t\t\t\t\t\tIntegrity",
+   "authors": [
+    {
+     "family": "Cullen",
+     "given": "Courtney"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "Collaboration Policies and Academic Integrity",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "SAGE Publications, Inc.",
+   "score": 24.7
+  }
+ ],
+ "search:5:moro s cortez p rita p 2014 a data driven approach to predict the success of bank telemarketing decision support systems": [
+  {
+   "doi": "10.1016/j.dss.2014.03.001",
+   "doi_display": "10.1016/j.dss.2014.03.001",
+   "type": "journal-article",
+   "title": "A data-driven approach to predict the success of bank telemarketing",
+   "authors": [
+    {
+     "family": "Moro",
+     "given": "Sérgio"
+    },
+    {
+     "family": "Cortez",
+     "given": "Paulo"
+    },
+    {
+     "family": "Rita",
+     "given": "Paulo"
+    }
+   ],
+   "years": [
+    2014
+   ],
+   "container": "Decision Support Systems",
+   "volume": "62",
+   "issue": null,
+   "pages": "22-31",
+   "article_number": null,
+   "publisher": "Elsevier BV",
+   "score": 102.7
+  },
+  {
+   "doi": "10.1111/exsy.12253",
+   "doi_display": "10.1111/exsy.12253",
+   "type": "journal-article",
+   "title": "A divide‐and‐conquer strategy using feature relevance and expert knowledge for enhancing a data mining approach to bank telemarketing",
+   "authors": [
+    {
+     "family": "Moro",
+     "given": "Sérgio"
+    },
+    {
+     "family": "Cortez",
+     "given": "Paulo"
+    },
+    {
+     "family": "Rita",
+     "given": "Paulo"
+    }
+   ],
+   "years": [
+    2017,
+    2018
+   ],
+   "container": "Expert Systems",
+   "volume": "35",
+   "issue": "3",
+   "pages": null,
+   "article_number": "e12253",
+   "publisher": "Wiley",
+   "score": 56.8
+  },
+  {
+   "doi": "10.1007/s00521-014-1703-0",
+   "doi_display": "10.1007/s00521-014-1703-0",
+   "type": "journal-article",
+   "title": "Using customer lifetime value and neural networks to improve the prediction of bank deposit subscription in telemarketing campaigns",
+   "authors": [
+    {
+     "family": "Moro",
+     "given": "Sérgio"
+    },
+    {
+     "family": "Cortez",
+     "given": "Paulo"
+    },
+    {
+     "family": "Rita",
+     "given": "Paulo"
+    }
+   ],
+   "years": [
+    2014,
+    2015
+   ],
+   "container": "Neural Computing and Applications",
+   "volume": "26",
+   "issue": "1",
+   "pages": "131-139",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 44.7
+  },
+  {
+   "doi": "10.21203/rs.3.rs-1695659/v1",
+   "doi_display": "10.21203/rs.3.rs-1695659/v1",
+   "type": "posted-content",
+   "title": "How does Machine Learning Predict the Success of Bank Telemarketing?",
+   "authors": [
+    {
+     "family": "Choi",
+     "given": "Youngkeun"
+    },
+    {
+     "family": "Choi",
+     "given": "Jae"
+    }
+   ],
+   "years": [
+    2022
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Research Square Platform LLC",
+   "score": 40.6
+  },
+  {
+   "doi": "10.1016/j.dss.2025.114468",
+   "doi_display": "10.1016/j.dss.2025.114468",
+   "type": "journal-article",
+   "title": "Unlocking big data success in the AI-driven era: Toward a unified theory for intelligent decision support",
+   "authors": [
+    {
+     "family": "Zhao",
+     "given": "Xi"
+    },
+    {
+     "family": "Dai",
+     "given": "Hua"
+    },
+    {
+     "family": "Hu",
+     "given": "Tao “Eric”"
+    },
+    {
+     "family": "Cheng",
+     "given": "Hsing K."
+    },
+    {
+     "family": "Zhang",
+     "given": "Ping"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "Decision Support Systems",
+   "volume": "194",
+   "issue": null,
+   "pages": "114468",
+   "article_number": "114468",
+   "publisher": "Elsevier BV",
+   "score": 36.3
+  }
+ ],
+ "search:5:journal of educational data mining": [
+  {
+   "doi": "10.1201/b10274-15",
+   "doi_display": "10.1201/b10274-15",
+   "type": "book-chapter",
+   "title": "Process Mining from Educational Data",
+   "authors": [],
+   "years": [
+    2010
+   ],
+   "container": "Handbook of Educational Data Mining",
+   "volume": null,
+   "issue": null,
+   "pages": "145-164",
+   "article_number": null,
+   "publisher": "CRC Press",
+   "score": 25.6
+  },
+  {
+   "doi": "10.1201/b10274-11",
+   "doi_display": "10.1201/b10274-11",
+   "type": "book-chapter",
+   "title": "Classiers for Educational Data Mining",
+   "authors": [],
+   "years": [
+    2010
+   ],
+   "container": "Handbook of Educational Data Mining",
+   "volume": null,
+   "issue": null,
+   "pages": "79-96",
+   "article_number": null,
+   "publisher": "CRC Press",
+   "score": 25.3
+  },
+  {
+   "doi": "10.1201/b10274-25",
+   "doi_display": "10.1201/b10274-25",
+   "type": "book-chapter",
+   "title": "Data Mining for Contextual Educational Recommendation and Evaluation Strategies",
+   "authors": [],
+   "years": [
+    2010
+   ],
+   "container": "Handbook of Educational Data Mining",
+   "volume": null,
+   "issue": null,
+   "pages": "279-294",
+   "article_number": null,
+   "publisher": "CRC Press",
+   "score": 24.6
+  },
+  {
+   "doi": "10.1007/springerreference_302449",
+   "doi_display": "10.1007/springerreference_302449",
+   "type": "reference-entry",
+   "title": "Educational Data Mining",
+   "authors": [],
+   "years": [],
+   "container": "SpringerReference",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Springer-Verlag",
+   "score": 24.4
+  },
+  {
+   "doi": "10.1201/b10274-12",
+   "doi_display": "10.1201/b10274-12",
+   "type": "book-chapter",
+   "title": "Clustering Educational Data",
+   "authors": [],
+   "years": [
+    2010
+   ],
+   "container": "Handbook of Educational Data Mining",
+   "volume": null,
+   "issue": null,
+   "pages": "97-114",
+   "article_number": null,
+   "publisher": "CRC Press",
+   "score": 24.2
+  }
+ ],
+ "search:5:adaptive citation graphs for detecting fabricated references in student essays": [
+  {
+   "doi": "10.32388/x5944m",
+   "doi_display": "10.32388/x5944m",
+   "type": "peer-review",
+   "title": "Review of: \"Sneaked references: Fabricated reference metadata distort citation counts\"",
+   "authors": [
+    {
+     "family": "Di Scala",
+     "given": "Jules"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Qeios Ltd",
+   "score": 32.0
+  },
+  {
+   "doi": "10.32388/5ylgoo",
+   "doi_display": "10.32388/5ylgoo",
+   "type": "peer-review",
+   "title": "Review of: \"Sneaked references: Fabricated reference metadata distort citation counts\"",
+   "authors": [
+    {
+     "family": "Di Scala",
+     "given": "Jules"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Qeios Ltd",
+   "score": 32.0
+  },
+  {
+   "doi": "10.32388/mdggiq",
+   "doi_display": "10.32388/mdggiq",
+   "type": "peer-review",
+   "title": "Review of: \"Sneaked references: Fabricated reference metadata distort citation counts\"",
+   "authors": [
+    {
+     "family": "Di Scala",
+     "given": "Jules"
+    }
+   ],
+   "years": [
+    2025
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Qeios Ltd",
+   "score": 31.9
+  },
+  {
+   "doi": "10.1629/uksg.786",
+   "doi_display": "10.1629/uksg.786",
+   "type": "journal-article",
+   "title": "Should we welcome hallucinated references?: citation integrity beyond fabricated sources",
+   "authors": [
+    {
+     "family": "Arandjelović",
+     "given": "Ognjen"
+    }
+   ],
+   "years": [
+    2026
+   ],
+   "container": "Insights",
+   "volume": "39",
+   "issue": null,
+   "pages": "22",
+   "article_number": null,
+   "publisher": "Ubiquity Press, Ltd.",
+   "score": 29.5
+  },
+  {
+   "doi": "10.2307/j.ctt4cgq0p.23",
+   "doi_display": "10.2307/j.ctt4cgq0p.23",
+   "type": "book-chapter",
+   "title": "REFERENCES",
+   "authors": [],
+   "years": [],
+   "container": "Machine Scoring of Student Essays",
+   "volume": null,
+   "issue": null,
+   "pages": "251-261",
+   "article_number": null,
+   "publisher": "Utah State University Press",
+   "score": 26.3
+  }
+ ],
+ "search:5:kessler m okafor j": [
+  {
+   "doi": "10.11648/j.jfmhc.20230902.11",
+   "doi_display": "10.11648/j.jfmhc.20230902.11",
+   "type": "journal-article",
+   "title": "Hemorrhoids Among People of Sifawa Community in Sokoto State",
+   "authors": [
+    {
+     "family": "Chukwuemeka Okafor",
+     "given": "Henry"
+    },
+    {
+     "family": "Nkechinyere Okafor",
+     "given": "Jane"
+    },
+    {
+     "family": "Ifeyinwa Okafor",
+     "given": "Rita"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Journal of Family Medicine and Health Care",
+   "volume": "9",
+   "issue": "2",
+   "pages": "28-33",
+   "article_number": "2521562",
+   "publisher": "Science Publishing Group",
+   "score": 15.5
+  },
+  {
+   "doi": "10.1515/9781618111227",
+   "doi_display": "10.1515/9781618111227",
+   "type": "edited-book",
+   "title": "The Wartime Diary Of Edmund Kessler",
+   "authors": [
+    {
+     "family": "Kessler",
+     "given": "Edmund"
+    }
+   ],
+   "years": [
+    2019
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Academic Studies Press",
+   "score": 15.2
+  },
+  {
+   "doi": "10.4314/njssci.v18i2.45128",
+   "doi_display": "10.4314/njssci.v18i2.45128",
+   "type": "journal-article",
+   "title": "Heterotopic pregnancy in a natural conception cycle: A case report",
+   "authors": [
+    {
+     "family": "Okafor",
+     "given": "CI"
+    },
+    {
+     "family": "Okafor",
+     "given": "CO"
+    }
+   ],
+   "years": [
+    2009
+   ],
+   "container": "Nigerian Journal of Surgical Sciences",
+   "volume": "18",
+   "issue": "2",
+   "pages": null,
+   "article_number": null,
+   "publisher": "African Journals Online (AJOL)",
+   "score": 15.2
+  },
+  {
+   "doi": "10.1515/9781618111227-007",
+   "doi_display": "10.1515/9781618111227-007",
+   "type": "book-chapter",
+   "title": "Autobiographical Statement",
+   "authors": [
+    {
+     "family": "Kessler",
+     "given": "Edmund"
+    },
+    {
+     "family": "Kessler",
+     "given": "Renata"
+    }
+   ],
+   "years": [
+    2019
+   ],
+   "container": "The Wartime Diary Of Edmund Kessler",
+   "volume": null,
+   "issue": null,
+   "pages": "19-22",
+   "article_number": null,
+   "publisher": "Academic Studies Press",
+   "score": 14.9
+  },
+  {
+   "doi": "10.1515/9781618111227-006",
+   "doi_display": "10.1515/9781618111227-006",
+   "type": "book-chapter",
+   "title": "The Kessler Family of Lwow",
+   "authors": [
+    {
+     "family": "Kessler",
+     "given": "Renata"
+    }
+   ],
+   "years": [
+    2019
+   ],
+   "container": "The Wartime Diary Of Edmund Kessler",
+   "volume": null,
+   "issue": null,
+   "pages": "15-18",
+   "article_number": null,
+   "publisher": "Academic Studies Press",
+   "score": 14.8
+  }
+ ],
+ "search:5:scientific reports 2023 article 14051": [
+  {
+   "doi": "10.46481/asr.2023.2.1.30",
+   "doi_display": "10.46481/asr.2023.2.1.30",
+   "type": "journal-article",
+   "title": "Introducing article numbering to African Scientific Reports",
+   "authors": [
+    {
+     "family": "Nigerian Society of Physical Sciences",
+     "given": ""
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "African Scientific Reports",
+   "volume": null,
+   "issue": null,
+   "pages": "30",
+   "article_number": null,
+   "publisher": "Nigerian Society of Physical Sciences",
+   "score": 24.2
+  },
+  {
+   "doi": "10.1177/27550311231187068",
+   "doi_display": "10.1177/27550311231187068",
+   "type": "journal-article",
+   "title": "Writing a useful empirical journal article",
+   "authors": [
+    {
+     "family": "King",
+     "given": "Andrew A."
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Journal of Management Scientific Reports",
+   "volume": "1",
+   "issue": "3-4",
+   "pages": "206-228",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 23.6
+  },
+  {
+   "doi": "10.1038/scientificamerican11051892-14050supp",
+   "doi_display": "10.1038/scientificamerican11051892-14050supp",
+   "type": "journal-article",
+   "title": "Training of Horses",
+   "authors": [],
+   "years": [
+    1892
+   ],
+   "container": "Scientific American",
+   "volume": "34",
+   "issue": "879supp",
+   "pages": "14050-14051",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 23.6
+  },
+  {
+   "doi": "10.1038/scientificamerican11051892-14051supp",
+   "doi_display": "10.1038/scientificamerican11051892-14051supp",
+   "type": "journal-article",
+   "title": "Aberration Problems",
+   "authors": [],
+   "years": [
+    1892
+   ],
+   "container": "Scientific American",
+   "volume": "34",
+   "issue": "879supp",
+   "pages": "14051-14053",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 23.3
+  },
+  {
+   "doi": "10.1038/s41598-023-45776-y",
+   "doi_display": "10.1038/s41598-023-45776-y",
+   "type": "journal-article",
+   "title": "RETRACTED ARTICLE: Micronized calcium carbonate to enhance water-based drilling fluid properties",
+   "authors": [
+    {
+     "family": "Basfar",
+     "given": "Salem"
+    },
+    {
+     "family": "Elkatatny",
+     "given": "Salaheldin"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "18295",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.3
+  }
+ ],
+ "search:5:scientific reports 2023 13 article 14051": [
+  {
+   "doi": "10.1038/s41598-023-45776-y",
+   "doi_display": "10.1038/s41598-023-45776-y",
+   "type": "journal-article",
+   "title": "RETRACTED ARTICLE: Micronized calcium carbonate to enhance water-based drilling fluid properties",
+   "authors": [
+    {
+     "family": "Basfar",
+     "given": "Salem"
+    },
+    {
+     "family": "Elkatatny",
+     "given": "Salaheldin"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "18295",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 24.6
+  },
+  {
+   "doi": "10.46481/asr.2023.2.1.30",
+   "doi_display": "10.46481/asr.2023.2.1.30",
+   "type": "journal-article",
+   "title": "Introducing article numbering to African Scientific Reports",
+   "authors": [
+    {
+     "family": "Nigerian Society of Physical Sciences",
+     "given": ""
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "African Scientific Reports",
+   "volume": null,
+   "issue": null,
+   "pages": "30",
+   "article_number": null,
+   "publisher": "Nigerian Society of Physical Sciences",
+   "score": 24.1
+  },
+  {
+   "doi": "10.1038/s41598-023-30426-0",
+   "doi_display": "10.1038/s41598-023-30426-0",
+   "type": "journal-article",
+   "title": "RETRACTED ARTICLE: Acid-modified CNT/Zinc Oxide\n         nanowires based high performance broadband photodetector",
+   "authors": [
+    {
+     "family": "Aier",
+     "given": "K. Moatemsu"
+    },
+    {
+     "family": "Dhar",
+     "given": "Jay Chandra"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "3193",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 23.6
+  },
+  {
+   "doi": "10.1177/27550311231187068",
+   "doi_display": "10.1177/27550311231187068",
+   "type": "journal-article",
+   "title": "Writing a useful empirical journal article",
+   "authors": [
+    {
+     "family": "King",
+     "given": "Andrew A."
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Journal of Management Scientific Reports",
+   "volume": "1",
+   "issue": "3-4",
+   "pages": "206-228",
+   "article_number": null,
+   "publisher": "SAGE Publications",
+   "score": 23.6
+  },
+  {
+   "doi": "10.1038/scientificamerican11051892-14050supp",
+   "doi_display": "10.1038/scientificamerican11051892-14050supp",
+   "type": "journal-article",
+   "title": "Training of Horses",
+   "authors": [],
+   "years": [
+    1892
+   ],
+   "container": "Scientific American",
+   "volume": "34",
+   "issue": "879supp",
+   "pages": "14050-14051",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 23.6
+  }
+ ],
+ "search:5:scientific reports 2023 13": [
+  {
+   "doi": "10.1038/s41598-023-33880-y",
+   "doi_display": "10.1038/s41598-023-33880-y",
+   "type": "journal-article",
+   "title": "Single-trajectory map equation",
+   "authors": [
+    {
+     "family": "Kawamoto",
+     "given": "Tatsuro"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "6597",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.9
+  },
+  {
+   "doi": "10.1038/s41598-023-28137-7",
+   "doi_display": "10.1038/s41598-023-28137-7",
+   "type": "journal-article",
+   "title": "Replacing discontinued Big Tech mobility reports: a penetration-based analysis",
+   "authors": [
+    {
+     "family": "Finazzi",
+     "given": "Francesco"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "935",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.8
+  },
+  {
+   "doi": "10.1038/s41598-023-37451-z",
+   "doi_display": "10.1038/s41598-023-37451-z",
+   "type": "journal-article",
+   "title": "Energy extraction, or lack thereof",
+   "authors": [
+    {
+     "family": "Gudapati",
+     "given": "Nishanth"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "11550",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.6
+  },
+  {
+   "doi": "10.1038/s41598-023-29940-y",
+   "doi_display": "10.1038/s41598-023-29940-y",
+   "type": "journal-article",
+   "title": "Dynamics of stochastic-constrained particles",
+   "authors": [
+    {
+     "family": "Guo",
+     "given": "Tao"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "2759",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.6
+  },
+  {
+   "doi": "10.1038/s41598-023-47653-0",
+   "doi_display": "10.1038/s41598-023-47653-0",
+   "type": "journal-article",
+   "title": "Racism is not about “race”",
+   "authors": [
+    {
+     "family": "Bressan",
+     "given": "Paola"
+    }
+   ],
+   "years": [
+    2023
+   ],
+   "container": "Scientific Reports",
+   "volume": "13",
+   "issue": "1",
+   "pages": null,
+   "article_number": "22339",
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 20.6
+  }
+ ],
+ "search:5:adaptive citation graphs": [
+  {
+   "doi": "10.12681/eadd/38595",
+   "doi_display": "10.12681/eadd/38595",
+   "type": "dissertation",
+   "title": "Bibliographic database analysis: citation graphs and indirect indicators",
+   "authors": [
+    {
+     "family": "Φραγκιαδάκη",
+     "given": "Ελένη"
+    }
+   ],
+   "years": [],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "National Documentation Centre (EKT)",
+   "score": 23.2
+  },
+  {
+   "doi": "10.59350/4090k-32341",
+   "doi_display": "10.59350/4090k-32341",
+   "type": "posted-content",
+   "title": "Graph based applications for academic discovery - Citation graphs, PID research graphs, Knowledge graphs and more",
+   "authors": [
+    {
+     "family": "Tay",
+     "given": "Chee Hsien"
+    }
+   ],
+   "years": [
+    2020
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Front Matter",
+   "score": 22.5
+  },
+  {
+   "doi": "10.59350/zy4rq-3vy85",
+   "doi_display": "10.59350/zy4rq-3vy85",
+   "type": "posted-content",
+   "title": "Graph based applications for academic discovery - Citation graphs, PID research graphs, Knowledge graphs and more",
+   "authors": [
+    {
+     "family": "Tay",
+     "given": "Chee Hsien"
+    }
+   ],
+   "years": [
+    2020
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Front Matter",
+   "score": 22.5
+  },
+  {
+   "doi": "10.21236/ad0652593",
+   "doi_display": "10.21236/ad0652593",
+   "type": "report",
+   "title": "ON CLUSTERING TECHNIQUES OF CITATION GRAPHS: ",
+   "authors": [
+    {
+     "family": "Preparata",
+     "given": "F. P."
+    },
+    {
+     "family": "Chien",
+     "given": "R. T."
+    }
+   ],
+   "years": [
+    1967
+   ],
+   "container": "",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "article_number": null,
+   "publisher": "Defense Technical Information Center",
+   "score": 21.9
+  },
+  {
+   "doi": "10.1023/a:1010573723540",
+   "doi_display": "10.1023/a:1010573723540",
+   "type": "journal-article",
+   "title": "Lattices in citation networks: An investigation into the structure of citation graphs",
+   "authors": [
+    {
+     "family": "Yong",
+     "given": "Fang"
+    },
+    {
+     "family": "Rousseau",
+     "given": "Ronald"
+    }
+   ],
+   "years": [
+    2001
+   ],
+   "container": "Scientometrics",
+   "volume": "50",
+   "issue": "2",
+   "pages": "273-287",
+   "article_number": null,
+   "publisher": "Springer Science and Business Media LLC",
+   "score": 21.0
+  }
+ ]
+}

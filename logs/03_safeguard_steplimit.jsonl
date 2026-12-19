@@ -1,0 +1,28 @@
+{"t": 1797687584.91, "event": "reference_start", "ref_id": "TEST-2", "text": "Kessler, M., & Okafor, J. (2021). Adaptive citation graphs for detecting fabricated references in student essays. Journal of Educational Data Mining, 13(2), 88–112."}
+{"t": 1797687584.91, "event": "guard", "ref_id": "TEST-2", "allowed": true, "injection_suspected": false, "reason": "Looks like a reference."}
+{"t": 1797687584.91, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687584.91, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.08, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.09, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.09, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.09, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.09, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.09, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.09, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.09, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.1, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.1, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.1, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.1, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.1, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.1, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.11, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.11, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.11, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.11, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.11, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.12, "event": "model_text", "ref_id": "TEST-2", "text": null}
+{"t": 1797687587.12, "event": "tool_call", "ref_id": "TEST-2", "tool": "search_crossref", "args": {"query": "adaptive citation graphs", "reason": "try again"}}
+{"t": 1797687587.12, "event": "tool_result", "ref_id": "TEST-2", "tool": "search_crossref", "summary": "5 candidates; top: Bibliographic database analysis: citation graphs and indirec (10.12681/eadd/38595, score 23.2)"}
+{"t": 1797687587.12, "event": "validator", "ref_id": "TEST-2", "message": "Step limit reached: falling back to NEEDS_REVIEW."}
+{"t": 1797687587.12, "event": "verdict", "ref_id": "TEST-2", "verdict": "NEEDS_REVIEW", "doi": null, "confidence": "low", "issues": ["Safeguard: step limit reached before a decision."]}

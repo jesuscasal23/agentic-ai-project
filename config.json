@@ -1,0 +1,25 @@
+{
+  "model": "gpt-4o-mini",
+  "temperature": 0,
+  "seed": 7,
+  "max_llm_turns_per_reference": 8,
+  "max_tool_calls_per_reference": 10,
+  "run_memory_size": 5,
+  "crossref": {
+    "base_url": "https://api.crossref.org",
+    "timeout_seconds": 20,
+    "max_retries": 2,
+    "search_rows": 5,
+    "user_agent": "RefCheck-capstone-agent/1.0 (educational project)"
+  },
+  "matching": {
+    "title_match": 0.90,
+    "title_partial": 0.75,
+    "author_close": 0.85
+  },
+  "paths": {
+    "system_prompt": "prompts/system_prompt.md",
+    "cache": "cache/crossref_cache.json",
+    "log_dir": "logs"
+  }
+}

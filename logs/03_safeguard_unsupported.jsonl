@@ -1,0 +1,6 @@
+{"t": 1797687584.9, "event": "reference_start", "ref_id": "TEST-1", "text": "Kessler, M., & Okafor, J. (2021). Adaptive citation graphs for detecting fabricated references in student essays. Journal of Educational Data Mining, 13(2), 88–112."}
+{"t": 1797687584.9, "event": "guard", "ref_id": "TEST-1", "allowed": true, "injection_suspected": false, "reason": "Looks like a reference."}
+{"t": 1797687584.9, "event": "model_text", "ref_id": "TEST-1", "text": null}
+{"t": 1797687584.9, "event": "tool_call", "ref_id": "TEST-1", "tool": "submit_verdict", "args": {"verdict": "VERIFIED", "doi": "10.1234/jedm.2021.088", "issues": [], "explanation": "Looks fine.", "confidence": "high"}}
+{"t": 1797687584.9, "event": "validator", "ref_id": "TEST-1", "message": "Downgraded VERIFIED -> NEEDS_REVIEW. R1: DOI '10.1234/jedm.2021.088' was never returned by a tool in this check."}
+{"t": 1797687584.9, "event": "verdict", "ref_id": "TEST-1", "verdict": "NEEDS_REVIEW", "doi": "10.1234/jedm.2021.088", "confidence": "low", "issues": ["Safeguard: R1: DOI '10.1234/jedm.2021.088' was never returned by a tool in this check."]}
