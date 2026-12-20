@@ -24,13 +24,13 @@ Project 6 of the AI Mastery Capstone (Agentic AI Systems). RefCheck is a single 
 ## How to run
 
 ```bash
-python3 -m venv .venv
+python3.15 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 cp .env.example .env        # then put your key after OPENAI_API_KEY= (.env is git-ignored)
 .venv/bin/jupyter notebook agentic_system.ipynb
 ```
 
-Then choose **Kernel → Restart & Run All**. A full run takes about eight minutes and uses roughly 0.35 million tokens, a few cents with gpt-4o-mini. To check a single reference from the command line:
+Then choose **Kernel → Restart Kernel and Run All Cells**. A full run takes about eight minutes and uses roughly 0.35 million tokens, a few cents with gpt-4o-mini. To check a single reference from the command line:
 
 ```bash
 .venv/bin/python agentic_system.py "Breiman, L. (2001). Random forests. Machine Learning, 45(1), 5–32."
