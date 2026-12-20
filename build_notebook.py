@@ -85,7 +85,7 @@ md("""
 | **Input guard** | `InputGuard` | Runs before the model. Rejects inputs that are requests rather than references (e.g. "write five references"), and flags instruction-like text as a possible prompt injection. |
 | **Reasoning loop** | `RefCheckAgent.check` | ReAct-style loop: the model sees the reference and its memory, chooses a tool (with a one-sentence `reason`), gets the observation back, and repeats until it calls `submit_verdict`. Hard limits: 8 model turns and 10 tool calls per reference. |
 | **Tools** | `TOOL_SCHEMAS`, `run_tool` | `lookup_doi` and `search_crossref` call the Crossref REST API. `compare_with_record` is plain Python: it compares title, first author, year, volume and DOI as written with the record, so string matching is not left to the model. `submit_verdict` ends the loop. |
-| **Working memory** | `ReferenceState` | The message history and the evidence (DOIs seen, comparison results) for the current reference. Cleared after each verdict so earlier references cannot leak into later decisions. |
+| **Working memory** | `ReferenceState` | The message history and the evidence (DOIs seen, comparison results) for the current reference. Cleared after each verdict, so earlier evidence is not carried over (only the short run memory below is). |
 | **Run memory** | `run_memory` | One-line summaries of the last 5 verdicts, shown to the model so it can notice a duplicate reference. Deliberately small. |
 | **Tool cache** | `ToolCache` | Crossref replies saved to `cache/crossref_cache.json`. Fewer API calls and identical tool results on reruns. |
 | **Output validator** | `VerdictValidator` | Checks the model's verdict against the evidence actually collected (rules R1 to R4). A verdict without support becomes `NEEDS_REVIEW`. |

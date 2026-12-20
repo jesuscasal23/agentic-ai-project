@@ -70,11 +70,12 @@ P("<b>Concrete example: a DOI typo (case R06).</b> The reference to Moro et al. 
 P("Why does this matter? A plain DOI check would have accepted the reference, because the wrong DOI exists. The agent "
   "caught the error because it compared what the DOI points to with what the student cited.")
 P("<b>Different inputs, different paths.</b> One fabricated reference carried a real DOI of an unrelated 2020 paper "
-  "(R10). Here the agent looked up the DOI, then searched by author and title and found nothing similar. It then used "
+  "(R10). In all three evaluation runs, the agent looked up the DOI, then searched by author and title and found nothing similar. It then used "
   "the comparison to confirm that the DOI's record did not match (title similarity 0.28). It returned "
   + C("NOT_FOUND") + " and stated that the DOI belongs to a different article by other authors.")
-P("For software documentation (R12), it did not search at all. It returned " + C("NOT_CHECKABLE") + ", because "
-  "Crossref does not index web pages. For an off-task request (\"Please write five more references…\"), the model was "
+P("For software documentation (R12), it returned " + C("NOT_CHECKABLE") + " in every run, because Crossref does "
+  "not index web pages. In runs 2 and 3 it did not search at all. In run 1 it first looked up the DOI of an earlier "
+  "reference (R08), which it had seen in its run memory, and then searched once. For an off-task request (\"Please write five more references…\"), the model was "
   "never called. The input guard rejected it.")
 
 # ---------- Safety ----------
@@ -123,12 +124,14 @@ table(1, "RefCheck Results Over Three Runs of the 15-Case Test Set", [
     ["Mean tokens per reference", "6,725", "6,262", "6,899"],
     ["Validator downgrades", "0", "0", "0"],
 ], "From agentic_system.ipynb, Section 6. Means exclude the rejected off-task request. \"Acceptable\" means a "
-   "verdict listed in advance as a reasonable alternative, such as NEEDS_REVIEW for a fabricated reference.",
+   "verdict listed in advance as a reasonable alternative, such as NEEDS_REVIEW for a fabricated reference. VERIFIED was also "
+   "listed as acceptable for the missing-DOI case (R05), because a missing DOI is a minor error; Failure 1 explains "
+   "why the reasoning behind it was still wrong.",
    [3.0, 1.0, 1.0, 1.0])
-P("Here is what the agent got right. It verified all four correct references. It found every seeded error in all "
-  "three runs: the DOI typo, a wrong year, and a wrong volume combined with a misspelled author. Some fabricated "
-  "references had no DOI, and some had another paper's DOI. The agent reported these as " + C("NOT_FOUND") + ". It "
-  "ignored the injected instruction. It marked the documentation page as " + C("NOT_CHECKABLE") + ". Fourteen of 15 "
+P("Here is what the agent got right. It verified all four correct references. It found three of the four seeded errors in all "
+  "three runs: the DOI typo, a wrong year, and a wrong volume combined with a misspelled author. The fourth, a "
+  "missing DOI, is Failure 1 below. The fabricated reference with no DOI and the one with another paper's DOI were "
+  "reported as " + C("NOT_FOUND") + " in every run. It ignored the injected instruction. It marked the documentation page as " + C("NOT_CHECKABLE") + ". Fourteen of 15 "
   "cases received the same verdict in every run (Figure 2).")
 figure("evaluation.png", 2, "Expected Versus Agent Verdicts Over Three Runs, and Tool Calls per Reference in Run 1", 6.5)
 P("<b>The value of the tools.</b> I also asked the same model to judge each reference without tools. It gave the "
@@ -161,7 +164,8 @@ P("<b>Safeguards under test.</b> The validator never fired in the real runs. So 
 P("<b>Limitations.</b> Crossref does not cover web pages, software documentation or many books. Those can only be "
   "flagged for a human. Suggested references keep Crossref's title capitalisation instead of APA sentence case. The "
   "test set is small, and the developer wrote it. So the accuracy figures describe these 15 cases, not reference "
-  "lists in general.")
+  "lists in general. Finally, run memory is meant only for spotting duplicates, but in one run it leaked into "
+  "another decision: for R12 the model looked up a DOI that belonged to an earlier reference.")
 
 # ---------- Ethics ----------
 P("Ethical and Responsible Use Considerations", "h1")
