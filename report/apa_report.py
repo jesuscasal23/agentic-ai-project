@@ -11,7 +11,7 @@ project = Path(sys.argv[1])
 FIG_DIR = project / "figures"
 
 TITLE = "RefCheck: Design and Evaluation of a Tool-Using Agent That Verifies Academic References"
-TITLE_PAGE = ["Jesus Casal", "AI Mastery Capstone", "Project 6: Agentic AI Systems", "December 19, 2026"]
+TITLE_PAGE = ["Jesus Casal", "AI Mastery Capstone", "Project 6: Agentic AI Systems", "December 22, 2026"]
 MINOR = {"a", "an", "the", "and", "or", "of", "to", "by", "for", "in", "on", "vs."}
 
 # ---------------------------------------------------------------- content model

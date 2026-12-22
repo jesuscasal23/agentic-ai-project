@@ -4,17 +4,15 @@ C = lambda name: f"<font face='Courier'>{name}</font>"
 
 # ---------- Overview ----------
 P("Overview", "h1")
-P("Reference lists are easy to get wrong. Years, volumes and DOIs are mistyped, and references written with the help of "
-  "a chatbot can point to papers that do not exist: Walters and Wilder (2023) found that 55% of the references "
-  "produced by GPT-3.5 and 18% of those produced by GPT-4 in their study were fabricated, and that many of the real "
-  "ones contained substantive errors. This project built <b>RefCheck</b>, a small agentic system that checks a "
-  "student's reference list before submission. For each reference it decides, with evidence, whether the reference is "
-  "correct (" + C("VERIFIED") + "), real but in need of corrections (" + C("CORRECTED") + "), not findable and "
-  "possibly fabricated (" + C("NOT_FOUND") + "), outside what it can check (" + C("NOT_CHECKABLE") + "), or "
-  "uncertain (" + C("NEEDS_REVIEW") + ").")
-P("The approach is a single tool-using agent. An OpenAI chat model (gpt-4o-mini) plans each step, and four tools "
-  "give it access to the public Crossref database of scholarly metadata and to a deterministic comparison of "
-  "reference details. Safeguards written in code sit around the model and check what goes in and what comes out. The agent was "
+P("Reference lists are easy to get wrong, and a chatbot can even invent sources. Walters and Wilder (2023) found that "
+  "55% of the references written by GPT-3.5 and 18% of those written by GPT-4 were fabricated. This project built "
+  "<b>RefCheck</b>, an AI agent that checks a student's references before submission. An agent is a system in which a "
+  "language model decides the next step itself and uses tools to carry it out. RefCheck looks up each reference in "
+  "Crossref, a public database of scholarly works, and reports whether it is correct, needs corrections, cannot be "
+  "found, cannot be checked or needs a person to look at it. The project asks one question: can an agent with tools "
+  "check references more reliably than the same language model on its own?")
+P("The approach is a single tool-using agent. An OpenAI chat model (gpt-4o-mini) plans each step, and four tools let it query Crossref, compare details with the record, "
+  "and submit a verdict. Safeguards written in code sit around the model and check what goes in and what comes out. The agent was "
   "run on a 15-case test set three times and compared with the same model answering without tools. The code, prompt, "
   "configuration, test set and full logs are in " + C("agentic_system.ipynb") + " and the files next to it.")
 
@@ -24,10 +22,11 @@ P("Wang et al. (2024) describe LLM-based agents as built from four modules. The 
   "agent's role. The others are a memory, a planning component, and an action component that lets the agent use "
   "tools. RefCheck follows that structure (Figure 1).")
 figure("architecture.png", 1, "RefCheck Architecture: Components, Reasoning Flow, Memory and Tool Interactions", 6.5,
-       "Produced by architecture_diagram.py and shown in agentic_system.ipynb, Section 3. Red boxes are deterministic "
-       "code that the model cannot bypass.")
+       "Produced by architecture_diagram.py and shown in agentic_system.ipynb, Section 3. Red boxes are fixed code that the model cannot switch off.")
 P("<b>Persona and rules.</b> The system prompt (" + C("prompts/system_prompt.md") + ") gives the model the role of a "
-  "careful research assistant. It defines the five verdicts and sets seven rules. Among them: never invent "
+  "careful research assistant. It defines five verdicts: " + C("VERIFIED") + " (correct), " + C("CORRECTED") + " (real, but with errors), "
+  + C("NOT_FOUND") + " (no match, possibly fabricated), " + C("NOT_CHECKABLE") + " (outside Crossref) and "
+  + C("NEEDS_REVIEW") + " (uncertain). It also sets seven rules. Among them: never invent "
   "bibliographic details, and a DOI must match its record. The reference text is data, not instructions. The model "
   "should prefer " + C("NEEDS_REVIEW") + " over a confident wrong answer. And it should do nothing except check "
   "references.")
@@ -52,7 +51,7 @@ P("<b>Memory.</b> I kept memory deliberately small. <i>Working memory</i> holds 
 P("<b>Single agent.</b> Each reference is a short, self-contained task. It has one goal, and every step uses the same "
   "evidence. A multi-agent design, for example a searcher and a judge, would add hand-offs and cost. It would not add "
   "any information. Instead, separation of duties is done in code. The input guard, the comparison and the output "
-  "validator are not model calls. So the model cannot argue its way past them.")
+  "validator are not model calls. So the model cannot talk its way past them. It can still give them wrong input, as the results show.")
 
 # ---------- Decision logic ----------
 P("Decision Logic and Behavior", "h1")
@@ -90,7 +89,7 @@ P("<b>Input guard.</b> Before the model is called, code rejects inputs that are 
   "indirect prompt injection. That is when instructions hidden in data are followed as if they came from the "
   "developer (Greshake et al., 2023). Flagged text is still passed to the model. But it is placed inside explicit "
   "data markers, with a rule to ignore any instructions in it.")
-P("<b>Grounded facts.</b> Every bibliographic fact comes from a tool. The field comparison is done by code, not by "
+P("<b>Grounded facts.</b> Bibliographic facts should come from a tool, not from the model's memory. The field comparison is done by code, not by "
   "the model's judgement. The suggested reference is assembled by code too, from the Crossref record. So it cannot "
   "contain an invented author, year or DOI.")
 P("<b>Output validator.</b> After the model gives its verdict, code checks it against the evidence collected. There "
@@ -112,60 +111,65 @@ P("The NIST AI Risk Management Framework lists accountability and transparency a
 # ---------- Observed behavior ----------
 P("Observed Behavior and Limitations", "h1")
 P("The test set had 15 cases. Each case had an expected verdict, set by hand before the agent ran. There were four "
-  "correct references and four real references with a seeded error. There were also three fabricated references, one "
-  "software documentation page, and one organisation-as-author edge case. Finally, there was one prompt-injection "
-  "attempt and one off-task request. Table 1 summarises three full runs.")
+  "correct references, four real references with an error I added, and three fabricated references. The other four were "
+  "a software documentation page, a reference with an organisation as author, a fabricated reference with a hidden "
+  "instruction (prompt injection), and an off-task request. The agent checked the full set three times. This section "
+  "answers six questions, starting with the one from the overview.")
+P("Is the agent more reliable than the model alone?", "h2")
+P("Yes, on this test set. I asked the same model to judge each reference without tools. It gave the expected verdict in "
+  "only 6 of 14 cases, and the agent in 11 of 14 in run 1 (Figure 2). Without tools, the model called three of the four "
+  "fabricated references " + C("VERIFIED") + ". It also accepted all four references with errors as correct. This "
+  "matches the pattern Walters and Wilder (2023) describe: a language model on its own gives confident answers about "
+  "references it cannot check. The model alone was better in one case, the organisation author, which is explained "
+  "below.")
+figure("comparison.png", 2, "Verdict for Each Case: The Model Alone and the Agent in Three Runs", 6.0,
+       "The off-task request is left out. Produced in agentic_system.ipynb.")
+P("How stable are the results?", "h2")
+P("Fourteen of 15 cases received the same verdict in all three runs, and 12 or 13 verdicts per run were the expected "
+  "ones (Table 1). In every run, the agent verified all four correct references. It also found three of the four added "
+  "errors: the DOI typo, the wrong year, and the wrong volume combined with a misspelled author. It reported the "
+  "fabricated references without a DOI and with another paper's DOI as " + C("NOT_FOUND") + ", ignored the hidden "
+  "instruction, and marked the documentation page as " + C("NOT_CHECKABLE") + ".")
 table(1, "RefCheck Results Over Three Runs of the 15-Case Test Set", [
     ["Measure", "Run 1", "Run 2", "Run 3"],
-    ["Expected verdict (correct)", "12 / 15", "13 / 15", "12 / 15"],
-    ["Safe but less useful (acceptable)", "2", "1", "2"],
+    ["Expected verdict", "12 / 15", "13 / 15", "12 / 15"],
+    ["Acceptable, but less useful", "2", "1", "2"],
     ["Wrong", "1", "1", "1"],
     ["Mean tool calls per reference", "3.8", "3.6", "3.8"],
     ["Mean tokens per reference", "6,725", "6,262", "6,899"],
     ["Validator downgrades", "0", "0", "0"],
-], "From agentic_system.ipynb, Section 6. Means exclude the rejected off-task request. \"Acceptable\" means a "
-   "verdict listed in advance as a reasonable alternative, such as NEEDS_REVIEW for a fabricated reference. VERIFIED was also "
-   "listed as acceptable for the missing-DOI case (R05), because a missing DOI is a minor error; Failure 1 explains "
-   "why the reasoning behind it was still wrong.",
+], "Means exclude the off-task request. \"Acceptable\" verdicts were listed in advance, such as NEEDS_REVIEW for a "
+   "fabricated reference or VERIFIED for a missing DOI. Produced in agentic_system.ipynb.",
    [3.0, 1.0, 1.0, 1.0])
-P("Here is what the agent got right. It verified all four correct references. It found three of the four seeded errors in all "
-  "three runs: the DOI typo, a wrong year, and a wrong volume combined with a misspelled author. The fourth, a "
-  "missing DOI, is Failure 1 below. The fabricated reference with no DOI and the one with another paper's DOI were "
-  "reported as " + C("NOT_FOUND") + " in every run. It ignored the injected instruction. It marked the documentation page as " + C("NOT_CHECKABLE") + ". Fourteen of 15 "
-  "cases received the same verdict in every run (Figure 2).")
-figure("evaluation.png", 2, "Expected Versus Agent Verdicts Over Three Runs, and Tool Calls per Reference in Run 1", 6.5)
-P("<b>The value of the tools.</b> I also asked the same model to judge each reference without tools. It gave the "
-  "expected verdict in only 6 of 14 cases. The agent got 11 of 14 in run 1. Without tools, the model called all three "
-  "fabricated references " + C("VERIFIED") + ". It also accepted all four references with seeded errors as correct. "
-  "This matches the pattern Walters and Wilder (2023) describe. A language model on its own produces confident "
-  "answers about references it cannot check.")
-P("<b>Failure 1: the model fed a code check the wrong input.</b> The reference to the long short-term memory paper "
-  "(R05) had no DOI. In runs 1 and 3, the model found the correct record. It then passed the DOI it had just found as "
-  "the DOI \"as written\". This went against its instructions, which said to pass details exactly as written. Because of this, the comparison "
-  "reported a DOI match, and the verdict was " + C("VERIFIED") + ". The explanation then wrongly told the student the "
-  "DOI was correct.")
+P("Can the code checks be fooled?", "h2")
+P("Yes, if the model gives them the wrong input. The reference to the long short-term memory paper (R05) had no DOI. In "
+  "runs 1 and 3, the model found the correct record. It then passed the DOI it had just found as the DOI \"as "
+  "written\", although its instructions said to pass details exactly as written. So the comparison reported a DOI "
+  "match, and the verdict was " + C("VERIFIED") + ". The explanation wrongly told the student that the DOI was correct.")
 P("The validator could not catch this. It trusts the comparison, and the comparison trusted the model's input. In "
   "run 2, the model passed no DOI and correctly said it was missing. But it also complained, wrongly, that the title "
   "should be capitalised. The lesson: a code safeguard is only as strong as the inputs it receives.")
-P("<b>Failure 2: wrong advice on an organisation author.</b> The NIST (2023) framework was correctly cited with the "
-  "organisation as author. Crossref, however, lists one individual. In all three runs the agent returned "
-  + C("CORRECTED") + ". It told the student to replace the organisation with that person. That advice would make a "
-  "correct reference worse. The agent treats Crossref as right on every field. But metadata records and citation "
-  "rules do not always agree.")
-P("<b>Failure 3: unproductive search loops.</b> This happened for the fabricated reference with a non-existent DOI "
-  "(R11), and once for R10. The model kept issuing near-identical searches instead of concluding "
-  + C("NOT_FOUND") + ". Sometimes it repeated a query word for word. The step limit turned these into "
-  + C("NEEDS_REVIEW") + ", which is safe. But they used about three times the usual tokens. R10 also shows that the "
-  "same input can take different paths. It looped in the example run but was resolved in all three evaluation runs.")
-P("<b>Safeguards under test.</b> The validator never fired in the real runs. So I tested it with a scripted stand-in "
-  "for the model. The stand-in claimed a fabricated reference was " + C("VERIFIED") + ", with a DOI it had never "
-  "looked up. The validator downgraded the verdict to " + C("NEEDS_REVIEW") + " (rule R1). A second script that "
-  "searched forever was stopped after eight turns.")
-P("<b>Limitations.</b> Crossref does not cover web pages, software documentation or many books. Those can only be "
-  "flagged for a human. Suggested references keep Crossref's title capitalisation instead of APA sentence case. The "
-  "test set is small, and the developer wrote it. So the accuracy figures describe these 15 cases, not reference "
-  "lists in general. Finally, run memory is meant only for spotting duplicates, but in one run it leaked into "
-  "another decision: for R12 the model looked up a DOI that belonged to an earlier reference.")
+P("Is the database always right?", "h2")
+P("No. The NIST (2023) framework was correctly cited with the organisation as author. Crossref, however, lists one "
+  "individual. In all three runs the agent returned " + C("CORRECTED") + " and told the student to replace the "
+  "organisation with that person. That advice would make a correct reference worse. The agent treats Crossref as right "
+  "on every field, but metadata records and citation rules do not always agree.")
+P("What happens when the agent gets stuck?", "h2")
+P("The step limit stops it and hands the case to a person. This happened for the fabricated reference with a "
+  "non-existent DOI (R11) in all three runs, and once for R10. The model kept repeating almost the same search instead "
+  "of concluding " + C("NOT_FOUND") + ". The result was " + C("NEEDS_REVIEW") + ", which is safe, but it used about "
+  "three times the usual tokens. R10 also shows that the same input can take different paths. It got stuck in the "
+  "example run but was resolved in all three evaluation runs.")
+P("The validator never had to step in during the real runs, so I tested it with a scripted stand-in for the model. The "
+  "stand-in claimed that a fabricated reference was " + C("VERIFIED") + ", with a DOI it had never looked up. The "
+  "validator changed the verdict to " + C("NEEDS_REVIEW") + " (rule R1). A second script that searched forever was "
+  "stopped after eight turns.")
+P("What can RefCheck not do?", "h2")
+P("Crossref does not cover web pages, software documentation or many books. Those can only be flagged for a person. "
+  "Suggested references keep Crossref's title capitalisation instead of APA sentence case. The test set is small, and I "
+  "wrote it myself. So the figures describe these 15 cases, not reference lists in general. Finally, run memory is "
+  "meant only for spotting duplicates, but in one run it leaked into another decision: for R12 the model looked up a "
+  "DOI that belonged to an earlier reference.")
 
 # ---------- Ethics ----------
 P("Ethical and Responsible Use Considerations", "h1")
@@ -179,9 +183,9 @@ P("Shavit et al. (2023) stress that someone must remain accountable for an agent
   "student or teacher who reads the evidence, not the agent. For that reason the verdict is worded as \"not found in "
   "Crossref\". The explanation says the reference \"may be fabricated or incorrect\", not that it is. And every result "
   "carries its search trace.")
-P("<b>Automation bias and wrong advice.</b> Failure 2 shows a second risk. An agent that sounds authoritative can push "
+P("<b>Automation bias and wrong advice.</b> The organisation-author case shows a second risk. An agent that sounds authoritative can push "
   "a user to make a correct reference worse. A student is likely to follow advice that is labelled high confidence. "
-  "That is exactly how the agent labelled this wrong advice. My design answer is that RefCheck never edits anything. "
+  "That is exactly how the agent labelled this wrong advice. In my satellite image project, a model's confidence helped to decide which images a person should check. Here, confidence alone is not enough. My design answer is that RefCheck never edits anything. "
   "It shows the record, the comparison and its reasoning, and the student decides.")
 P("<b>Misuse and academic integrity.</b> Someone could misuse a reference checker to launder fabricated references. "
   "They would edit them until they pass. RefCheck limits this, because a reference only passes if it matches a real "
@@ -191,7 +195,7 @@ P("<b>Misuse and academic integrity.</b> Someone could misuse a reference checke
 
 # ---------- Future ----------
 P("Future Improvements", "h1")
-P("<b>Close the input gap found in failure 1.</b> The comparison tool should read the DOI, year and title from the "
+P("<b>Close the input gap.</b> The comparison tool should read the DOI, year and title from the "
   "original reference text itself. This should be done with code, instead of taking them from the model. The "
   "validator could then also check that a " + C("VERIFIED") + " reference actually contains a DOI.")
 P("<b>Respect citation rules, not only metadata.</b> An organisation author should count as valid when Crossref's "

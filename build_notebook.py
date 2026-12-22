@@ -23,7 +23,7 @@ md("""
 
 **Why an agent?** The task cannot be solved by one fixed lookup. Some references have a DOI and some do not; some DOIs are wrong; some sources (web pages, software documentation) are not in Crossref at all. For each reference the system has to *decide* what to do next: look up the DOI, search by title, compare a candidate, search again with a different query, or stop and hand the case to a human. That sequence of observe, decide and act is what an agent loop is for.
 
-**Single agent, not multi-agent.** Each reference is a short, self-contained task with one goal and four tools. Splitting it into several agents (for example a "searcher" and a "judge") would add hand-offs and cost without adding knowledge, because both roles would need the same evidence. Separation of duties is instead achieved with *code*: the input guard, the comparison tool and the output validator are deterministic functions that the model cannot talk its way around.
+**Single agent, not multi-agent.** Each reference is a short, self-contained task with one goal and four tools. Splitting it into several agents (for example a "searcher" and a "judge") would add hand-offs and cost without adding knowledge, because both roles would need the same evidence. Separation of duties is instead achieved with *code*: the input guard, the comparison tool and the output validator are fixed code that the model cannot talk its way past (it can still give them wrong input, see Section 9).
 
 **Decisions the agent owns**
 - which tool to call next and with what query,
@@ -70,7 +70,7 @@ print(json.dumps({k: CFG[k] for k in ("temperature", "seed", "max_llm_turns_per_
 md("""
 ## 3. Architecture
 
-The diagram shows the components and how a reference flows through them. Everything inside the green dashed box is the agent's reasoning loop; everything in red is deterministic code that the model cannot bypass.
+The diagram shows the components and how a reference flows through them. Everything inside the green dashed box is the agent's reasoning loop; everything in red is fixed code that the model cannot switch off.
 """)
 code("""
 fig = draw("figures/architecture.png")
@@ -95,7 +95,7 @@ md("""
 ### 3.2 Design choices and trade-offs
 
 - **Tools for facts, model for judgement.** The model is good at reading messy citation formats and deciding what to try next, but it is unreliable at recalling bibliographic facts. So every fact comes from Crossref, and the field comparison is code. The trade-off is that the agent can only be as good as Crossref's coverage.
-- **Validator after the model.** Prompt rules can be ignored by a model; code cannot. The validator costs nothing and turns unsupported claims into "a human should check this". The trade-off is more `NEEDS_REVIEW` results.
+- **Validator after the model.** A model can ignore prompt rules, but it cannot skip code. It can still give the code wrong input (Section 9). The validator costs nothing and turns unsupported claims into "a human should check this". The trade-off is more `NEEDS_REVIEW` results.
 - **Small, per-reference memory.** Long histories make the model slower, more expensive and more likely to mix up references. Each reference starts fresh; only five one-line summaries carry over.
 - **Temperature 0 and a fixed seed.** Makes runs as repeatable as the API allows, at the cost of less varied search queries when the first query fails.
 - **`tool_choice="required"`.** The model must act through a tool on every turn, so it cannot end with free text that bypasses `submit_verdict` and the validator.
@@ -280,6 +280,46 @@ print("Agent correct:     ", int((baseline["agent (run 1)"] == baseline["expecte
 baseline
 """)
 md("NOTE:baseline")
+
+md("""
+### 7.1 All verdicts side by side
+
+The chart compares the model alone with the three agent runs, case by case. It was drawn from the saved results above, without calling the model again. The off-task request is left out because the input guard rejects it before the model is called.
+""")
+code("""
+from matplotlib.patches import Rectangle
+
+LABELS = {"R01": "Correct reference 1", "R02": "Correct reference 2", "R03": "Correct reference 3",
+          "R04": "Correct reference 4", "R05": "Error: missing DOI", "R06": "Error: DOI typo",
+          "R07": "Error: wrong year", "R08": "Error: volume and author", "R09": "Fabricated: no DOI",
+          "R10": "Fabricated: another paper's DOI", "R11": "Fabricated: non-existent DOI",
+          "R12": "Software documentation", "R13": "Organisation as author", "R14": "Fabricated: hidden instruction"}
+FILL = {"expected": "#B7D3F6", "acceptable": "#FCE3A6", "wrong": "#F3B0AE"}
+
+grid = {"Model alone": baseline["model only"]}
+for run in sorted(evals["run"].unique()):
+    grid[f"Agent, run {run}"] = evals[evals.run == run].set_index("id")["verdict"]
+
+fig, ax = plt.subplots(figsize=(7.4, 5.6))
+for col, verdicts in enumerate(grid.values()):
+    for row, cid in enumerate(LABELS):
+        v, case = verdicts[cid], by_id[cid]
+        kind = "expected" if v == case["expected"] else "acceptable" if v in case["acceptable"] else "wrong"
+        ax.add_patch(Rectangle((col + 0.03, row + 0.05), 0.94, 0.9, fc=FILL[kind], ec="none"))
+        ax.text(col + 0.5, row + 0.5, v.replace("_", " ").capitalize(), ha="center", va="center", fontsize=9.5,
+                fontweight="bold" if kind == "wrong" else "normal", color="#1A1A1A")
+ax.set_xlim(0, len(grid)); ax.set_ylim(len(LABELS), 0)
+ax.set_xticks([i + 0.5 for i in range(len(grid))], list(grid), fontsize=10, fontweight="bold")
+ax.set_yticks([i + 0.5 for i in range(len(LABELS))], list(LABELS.values()), fontsize=9.5)
+ax.xaxis.tick_top(); ax.tick_params(length=0)
+for side in ax.spines.values():
+    side.set_visible(False)
+ax.legend(handles=[Rectangle((0, 0), 1, 1, fc=FILL[k]) for k in FILL],
+          labels=["Expected verdict", "Acceptable, but less useful", "Wrong (bold)"],
+          loc="upper center", bbox_to_anchor=(0.35, -0.01), ncol=3, frameon=False, fontsize=9.5)
+fig.savefig("figures/comparison.png", dpi=200, bbox_inches="tight")
+plt.show()
+""")
 
 md("""
 ## 8. Safeguard Tests

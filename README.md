@@ -9,7 +9,7 @@ Project 6 of the AI Mastery Capstone (Agentic AI Systems). RefCheck is a single 
 - `prompts/system_prompt.md`: persona and rules given to the model
 - `config.json`: model, temperature, seed, step limits, matching thresholds, Crossref settings
 - `test_references.json`: the 15 evaluation cases with expected verdicts
-- `architecture_diagram.py` → `figures/architecture.png`: the architecture diagram
+- `architecture_diagram.py` → `figures/architecture.png`: the architecture diagram (`figures/comparison.png` and `figures/evaluation.png` are drawn in the notebook)
 - `module_summary.pdf` / `.docx`: the Agentic AI System Design Report (APA 7). `report/` holds its text, the course APA 7 template, and the build script, which fills the template and exports the PDF with Pages on macOS (`.venv/bin/python report/apa_report.py .`)
 - `logs/`: JSON-lines traces of every run used in the report, plus `evaluation_results.csv`
 - `cache/crossref_cache.json`: saved Crossref replies (public metadata only)
