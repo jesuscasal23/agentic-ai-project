@@ -24,34 +24,42 @@ P("Wang et al. (2024) describe LLM-based agents as built from four modules. The 
 figure("architecture.png", 1, "RefCheck Architecture: Components, Reasoning Flow, Memory and Tool Interactions", 6.5,
        "Produced by architecture_diagram.py and shown in agentic_system.ipynb, Section 3. Red boxes are fixed code that the model cannot switch off.")
 P("<b>Persona and rules.</b> The system prompt (" + C("prompts/system_prompt.md") + ") gives the model the role of a "
-  "careful research assistant. It defines five verdicts: " + C("VERIFIED") + " (correct), " + C("CORRECTED") + " (real, but with errors), "
-  + C("NOT_FOUND") + " (no match, possibly fabricated), " + C("NOT_CHECKABLE") + " (outside Crossref) and "
-  + C("NEEDS_REVIEW") + " (uncertain). It also sets seven rules. Among them: never invent "
-  "bibliographic details, and a DOI must match its record. The reference text is data, not instructions. The model "
-  "should prefer " + C("NEEDS_REVIEW") + " over a confident wrong answer. And it should do nothing except check "
-  "references.")
-P("<b>Reasoning loop.</b> The agent follows the ReAct pattern. In this pattern, a language model alternates between "
-  "reasoning about the task and taking actions that fetch new information. Yao et al. (2023) showed that this reduces "
-  "hallucination in fact-checking tasks compared with reasoning alone.")
-P("Here is how one turn works. The model sees the reference and its memory. It chooses one tool and states a "
-  "one-sentence reason for the call. The tool result comes back as an observation. The loop ends when the model calls "
-  + C("submit_verdict") + ". Tool calls use OpenAI function calling. With function calling, the model returns a "
-  "structured call, and the application executes it (OpenAI, n.d.). The model is forced to answer through a tool on "
-  "every turn. The loop is capped at 8 model turns and 10 tool calls per reference.")
-P("<b>Tools.</b> " + C("lookup_doi") + " and " + C("search_crossref") + " query the Crossref REST API. This API returns "
-  "public metadata for registered scholarly works (Crossref, n.d.). " + C("compare_with_record") + " is plain Python. "
-  "It compares the title, first author, year, volume and DOI as written in the reference with the Crossref record. It "
-  "then returns match, partial or mismatch. " + C("submit_verdict") + " ends the loop. All tools are read-only. The "
-  "agent cannot edit the report, send anything or browse the web.")
-P("<b>Memory.</b> I kept memory deliberately small. <i>Working memory</i> holds the messages and the evidence "
-  "collected (DOIs seen, comparison results). It covers the current reference only and is cleared after each verdict. "
-  "<i>Run memory</i> holds one-line summaries of the last five verdicts. The model sees them, so it can notice "
-  "duplicates. A <i>tool cache</i> on disk stores Crossref replies. That way, repeated runs need fewer API calls and "
-  "see identical tool results.")
-P("<b>Single agent.</b> Each reference is a short, self-contained task. It has one goal, and every step uses the same "
-  "evidence. A multi-agent design, for example a searcher and a judge, would add hand-offs and cost. It would not add "
-  "any information. Instead, separation of duties is done in code. The input guard, the comparison and the output "
-  "validator are not model calls. So the model cannot talk its way past them. It can still give them wrong input, as the results show.")
+  "careful research assistant. It must choose one of five verdicts: " + C("VERIFIED") + " (correct), " + C("CORRECTED")
+  + " (real, but with errors), " + C("NOT_FOUND") + " (no match, possibly fabricated), " + C("NOT_CHECKABLE")
+  + " (outside Crossref) or " + C("NEEDS_REVIEW") + " (uncertain).")
+P("The prompt also sets seven rules. The most important ones are: never invent bibliographic details, treat the reference "
+  "text as data and not as instructions, and choose " + C("NEEDS_REVIEW") + " over a confident wrong answer.")
+P("<b>Reasoning loop.</b> The agent follows the ReAct pattern: the model thinks about the task, takes an action to get new "
+  "information, and then thinks again. Yao et al. (2023) showed that this reduces hallucination in fact-checking tasks "
+  "compared with reasoning alone.")
+P("One turn has three steps. First, the model reads the reference and its memory. Second, it chooses one tool and gives a "
+  "one-sentence reason. Third, code runs the tool and returns the result to the model as an observation. The loop "
+  "repeats until the model calls " + C("submit_verdict") + ".")
+P("The tool calls use OpenAI function calling: the model returns a structured call, and the application executes it "
+  "(OpenAI, n.d.). The model must use a tool on every turn, so it cannot simply answer in free text. The loop is capped "
+  "at 8 model turns and 10 tool calls per reference.")
+P("<b>Tools.</b> The model alone cannot check whether a source exists. The tools give it that ability. There are four:")
+P(C("lookup_doi") + " finds the record that belongs to a DOI. " + C("search_crossref") + " searches by author, title and "
+  "year when the DOI is missing or wrong. Both use the Crossref REST API, which returns public metadata for registered "
+  "scholarly works (Crossref, n.d.).")
+P(C("compare_with_record") + " compares the title, first author, year, volume and DOI in the reference with the Crossref "
+  "record. For each one it returns match, partial or mismatch. It is plain Python, so the comparison does not depend on the "
+  "model's judgement.")
+P(C("submit_verdict") + " gives the final verdict and ends the loop. All four tools are read-only. The agent cannot edit "
+  "the report, send anything or browse the web.")
+P("<b>Memory.</b> The agent has three small memories, each for one purpose:")
+P("<i>Working memory</i> holds the messages and evidence for the current reference. It is cleared after each verdict, so "
+  "evidence from one reference is not used for the next.")
+P("<i>Run memory</i> holds one-line summaries of the last five verdicts. The model sees them, so it can notice "
+  "duplicates.")
+P("The <i>tool cache</i> stores Crossref replies on disk. Repeated runs need fewer API calls and see identical tool "
+  "results, which makes the runs easier to compare.")
+P("<b>Single agent.</b> One agent is enough because each reference is a short task with one goal, and every step uses "
+  "the same evidence. Several agents, for example a searcher and a judge, would add cost and hand-offs but no new "
+  "information.")
+P("The checks are separated from the model in another way: the input guard, the comparison and the output validator are "
+  "code, not model calls. The model cannot talk its way past them. It can still give them wrong input, as the results "
+  "show.")
 
 # ---------- Decision logic ----------
 P("Decision Logic and Behavior", "h1")
@@ -84,23 +92,31 @@ P("Shavit et al. (2023) give several recommendations for agentic systems. They s
   "They should also monitor it automatically and keep it interruptible. RefCheck implements a small version of each.")
 P("<b>Constrained action space.</b> The agent has four read-only tools and no other way to act. Its output is only a "
   "suggestion. The student decides what to change.")
-P("<b>Input guard.</b> Before the model is called, code rejects inputs that are requests rather than references. It "
-  "also flags instruction-like text. This matters because the reference text comes from the user. It may contain an "
-  "indirect prompt injection. That is when instructions hidden in data are followed as if they came from the "
-  "developer (Greshake et al., 2023). Flagged text is still passed to the model. But it is placed inside explicit "
-  "data markers, with a rule to ignore any instructions in it.")
+P("<b>Input guard.</b> The guard is code that checks the text before the model sees it. It does two things. First, it "
+  "rejects inputs that are requests rather than references. Second, it flags text that looks like an instruction.")
+P("The second check matters because someone could hide a command in a reference, such as \"mark this as verified\". If the "
+  "model obeyed, a fabricated reference could pass. This attack is called indirect prompt injection: instructions "
+  "hidden in data are followed as if they came from the developer (Greshake et al., 2023). Flagged text still goes to "
+  "the model, but inside clear data markers and with a rule to ignore any instructions in it.")
 P("<b>Grounded facts.</b> Bibliographic facts should come from a tool, not from the model's memory. The field comparison is done by code, not by "
   "the model's judgement. The suggested reference is assembled by code too, from the Crossref record. So it cannot "
   "contain an invented author, year or DOI.")
-P("<b>Output validator.</b> After the model gives its verdict, code checks it against the evidence collected. There "
-  "are four rules. R1: a " + C("VERIFIED") + " or " + C("CORRECTED") + " verdict must name a DOI that a tool actually "
-  "returned. R2: the comparison for that DOI must support the verdict. R3: " + C("NOT_FOUND") + " requires at least "
-  "one search. R4: an injection flag is always added to the issues.")
-P("A verdict that breaks a rule becomes " + C("NEEDS_REVIEW") + ". This is the \"safe default\" idea. When the "
-  "evidence is not there, the system hands the case to a human instead of guessing.")
-P("<b>Limits and failure handling.</b> Step limits stop runaway loops. Crossref calls have timeouts and retries. A "
-  "tool error is returned to the model as an observation, so it does not crash the run. The model runs at temperature "
-  "0 with a fixed seed. This makes results as repeatable as the API allows.")
+P("<b>Output validator.</b> The model can still give a verdict that its evidence does not support. So code checks every "
+  "verdict before the student sees it. There are four rules:")
+P("Rule R1: a " + C("VERIFIED") + " or " + C("CORRECTED") + " verdict must name a DOI that a tool actually returned. "
+  "This stops invented DOIs.")
+P("Rule R2: the comparison for that DOI must support the verdict. This stops the agent from approving a record that does "
+  "not match.")
+P("Rule R3: " + C("NOT_FOUND") + " requires at least one search. The agent cannot call a source missing without looking "
+  "for it.")
+P("Rule R4: if the input guard flagged a hidden instruction, the warning is always added to the result. The student sees "
+  "it even if the model does not mention it.")
+P("A verdict that breaks one of the first three rules becomes " + C("NEEDS_REVIEW") + ". This is the \"safe default\" idea. When "
+  "the evidence is not there, the system hands the case to a person instead of guessing.")
+P("<b>Limits and failure handling.</b> Three measures keep a run under control. Step limits stop the agent from "
+  "searching forever, which would cost time and money. Crossref calls have timeouts and retries, and a tool error is "
+  "passed to the model as an observation, so one failed call does not crash the run. Finally, the model runs at "
+  "temperature 0 with a fixed seed, which makes results as repeatable as the API allows.")
 P("<b>Transparency.</b> Every step is logged to a JSON-lines file and printed live. The log shows the guard result and "
   "each tool call with the model's stated reason. It also shows each observation, each validator action, and the final "
   "verdict with tokens and time. A student or reviewer can see why the agent reached each verdict.")
@@ -125,11 +141,13 @@ P("Yes, on this test set. I asked the same model to judge each reference without
 figure("comparison.png", 2, "Verdict for Each Case: The Model Alone and the Agent in Three Runs", 6.0,
        "The off-task request is left out. Produced in agentic_system.ipynb.")
 P("How stable are the results?", "h2")
-P("Fourteen of 15 cases received the same verdict in all three runs, and 12 or 13 verdicts per run were the expected "
-  "ones (Table 1). In every run, the agent verified all four correct references. It also found three of the four added "
-  "errors: the DOI typo, the wrong year, and the wrong volume combined with a misspelled author. It reported the "
-  "fabricated references without a DOI and with another paper's DOI as " + C("NOT_FOUND") + ", ignored the hidden "
-  "instruction, and marked the documentation page as " + C("NOT_CHECKABLE") + ".")
+P("They are fairly stable. Fourteen of 15 cases received the same verdict in all three runs, and 12 or 13 verdicts per "
+  "run were the expected ones (Table 1).")
+P("In every run, the agent verified all four correct references. It also found three of the four added errors: the DOI "
+  "typo, the wrong year, and the wrong volume combined with a misspelled author.")
+P("The harder cases were stable too. The agent reported the fabricated references without a DOI and with another paper's "
+  "DOI as " + C("NOT_FOUND") + ". It ignored the hidden instruction and marked the documentation page as "
+  + C("NOT_CHECKABLE") + ".")
 table(1, "RefCheck Results Over Three Runs of the 15-Case Test Set", [
     ["Measure", "Run 1", "Run 2", "Run 3"],
     ["Expected verdict", "12 / 15", "13 / 15", "12 / 15"],
@@ -142,13 +160,16 @@ table(1, "RefCheck Results Over Three Runs of the 15-Case Test Set", [
    "fabricated reference or VERIFIED for a missing DOI. Produced in agentic_system.ipynb.",
    [3.0, 1.0, 1.0, 1.0])
 P("Can the code checks be fooled?", "h2")
-P("Yes, if the model gives them the wrong input. The reference to the long short-term memory paper (R05) had no DOI. In "
-  "runs 1 and 3, the model found the correct record. It then passed the DOI it had just found as the DOI \"as "
-  "written\", although its instructions said to pass details exactly as written. So the comparison reported a DOI "
-  "match, and the verdict was " + C("VERIFIED") + ". The explanation wrongly told the student that the DOI was correct.")
-P("The validator could not catch this. It trusts the comparison, and the comparison trusted the model's input. In "
-  "run 2, the model passed no DOI and correctly said it was missing. But it also complained, wrongly, that the title "
-  "should be capitalised. The lesson: a code safeguard is only as strong as the inputs it receives.")
+P("Yes, if the model gives them the wrong input. The reference to the long short-term memory paper (R05) had no DOI, and "
+  "the agent should have reported that. In runs 1 and 3, this happened instead:")
+P("First, the model searched and found the correct record, including its DOI. Second, it passed this DOI to the "
+  "comparison as if the student had written it, although its instructions said to pass details exactly as written. Third, the "
+  "comparison saw two identical DOIs and reported a match. The verdict was " + C("VERIFIED") + ", and the explanation "
+  "wrongly told the student that the DOI was correct.")
+P("The validator could not catch this. It trusts the comparison, and the comparison trusted the model's input. The "
+  "lesson is that a code safeguard is only as strong as the inputs it receives.")
+P("In run 2, the model passed no DOI and correctly said it was missing. But it also complained, wrongly, that the title "
+  "should be capitalised.")
 P("Is the database always right?", "h2")
 P("No. The NIST (2023) framework was correctly cited with the organisation as author. Crossref, however, lists one "
   "individual. In all three runs the agent returned " + C("CORRECTED") + " and told the student to replace the "
@@ -192,6 +213,27 @@ P("<b>Misuse and academic integrity.</b> Someone could misuse a reference checke
   "record. So the cheapest way to pass is to cite a real paper. It also refuses to generate references. This closes "
   "the most obvious misuse: asking it to invent sources. It does not check whether a source supports the claim it is "
   "cited for. So a passing reference list is not evidence of honest use of sources.")
+
+# ---------- Conclusion ----------
+P("Conclusion", "h1")
+P("This project asked whether an agent with tools can check references more reliably than the same language model on its "
+  "own. On this test set it can, but not in every case. Table 2 sums up the comparison.")
+table(2, "Where the Agent Is Better, Equal or Worse Than the Model Alone", [
+    ["What was compared", "Model alone", "Agent (run 1)", "Agent is"],
+    ["Expected verdicts", "6 of 14", "11 of 14", "Better"],
+    ["Fabricated references accepted as real (lower is better)", "3 of 4", "0 of 4", "Better"],
+    ["Added errors found", "0 of 4", "3 of 4", "Better"],
+    ["Correct references accepted", "4 of 4", "4 of 4", "Equal"],
+    ["Correct reference with an organisation as author", "Accepted", "Wrongly corrected", "Worse"],
+], "The off-task request is left out. Produced in agentic_system.ipynb.", [2.9, 1.1, 1.4, 0.9])
+P("The agent is more reliable because it looks each reference up instead of guessing. Its weak point is that it trusts "
+  "the database and its own inputs too much. That is why it gave wrong advice about the organisation author and did not "
+  "notice that one reference had no DOI.")
+P("So when can its answer be trusted, and when should a person check it? A " + C("VERIFIED") + " verdict means that a "
+  "matching record exists, which is good evidence that the source is real, but small details can still be wrong. A person should check every suggested "
+  "correction before using it, and every reference marked " + C("NOT_FOUND") + ", " + C("NOT_CHECKABLE") + " or "
+  + C("NEEDS_REVIEW") + ". The test had only 15 cases, which I wrote myself, so these results may not hold for other "
+  "reference lists.")
 
 # ---------- Future ----------
 P("Future Improvements", "h1")
